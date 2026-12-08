@@ -1246,6 +1246,15 @@ Sozlamalar → Oynatish (yoki Avtoijro) → Keyingi videoni avtomatik ravishda i
   <string name="morphe_hide_view_count_summary">"Cheklovlar:
 • Shorts javonlarida ko'rishlar soni ko'rinishi mumkin
 • Avtomobil maketi bilan ishlamaydi"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\"Kanalni ko\'rish\" tugmasini yashirish</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\"Kanalga o\'tish\" tugmasini yashirish</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">\"Hamjamiyatga o\'tish\" tugmasini yashirish</string>
   <string name="morphe_hide_web_search_results_title">Veb qidiruv natijalarini yashirish</string>
   <string name="morphe_hide_web_search_results_summary">Qidiruv natijalaridan \'Vebdan natija\' bo\'limini yashiradi</string>
   <string name="morphe_hide_you_may_like_section_title">“Sizga yoqishi mumkin” bo\'limini yashirish</string>
@@ -2390,7 +2399,7 @@ Avtomatik yozish inkognito rejimida, akkaunt identifikatori mavjud bo'lmaganda y
   <string name="morphe_custom_playback_speeds_parse_exception">Noto\'g\'ri maxsus ijro tezliklari</string>
   <string name="morphe_custom_speed_menu_title">Maxsus tezlik menyusi</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Audio pitch boshqaruvini yoqish</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Tezlashtirilganda ovozlar baland ohangda yoki chipmunklarga o\'xshab chiqadi</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Tezlashtirilganda ovozlar juda baland yoki chipmunklarga o\'xshab eshitiladi</string>
   <string name="morphe_playback_audio_time_stretching_title">Audio vaqtni cho\'zish</string>
   <string name="morphe_playback_audio_time_stretching_summary">Tezlik va pitchni mustaqil ravishda sozlash imkonini beradi, audio artefaktlarga olib kelishi mumkin</string>
   <string name="morphe_restore_old_speed_menu_title">Eski tezlik menyusini tiklash</string>
@@ -2513,7 +2522,7 @@ Batafsil ma'lumot olish uchun MyMemory.translated.net ni oching."</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA hamjamiyat treklari muallif tomonidan yaratilgan uslublar va animatsiyalar uchun libass kutubxonasidan foydalanadi. Ularning joylashuvi odatiy ko\'rinish boshqaruvlaridan ko\'ra skriptga asoslanadi. Yetishmayotgan shriftlar natijani o\'zgartirishi mumkin. Agar mahalliy kutubxonalar yuklanmasa (masalan, ba\'zi root o\'rnatishlarda), ushbu treklar ro\'yxatga kiritilmaydi.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">masalan, Shorts videolarini yashirish, homiy tomonidan moliyalashtirilgan segmentlarni tashlab ketish, videolarning avtomatik ijrosini to\'xtatish</string>
-  <string name="morphe_settings_assistant_offtopic_note">Men faqat YouTube ilovasini sozlash va mod qilish uchun sozlamalarni topa olyapman. \"Shorts videolarini yashirish\" yoki \"homiy tomonidan moliyalashtirilgan segmentlarni tashlab ketish\" kabi narsalarni sinab ko\'ring.</string>
+  <string name="morphe_settings_assistant_offtopic_note">Men faqat YouTube ilovasini sozlash va mod qilish uchun sozlamalarni topa olaman. Masalan, \"Shortsni yashirish\" yoki \"homiylik qilingan segmentlarni tashlab o\'tish\" kabi narsalarni sinab ko\'ring.</string>
   <string name="morphe_youtube_builtin_appearance_title">Tashqi ko\'rinish</string>
   <string name="morphe_youtube_builtin_appearance_path">Sozlamalar &gt; Umumiy &gt; Ko\'rinish</string>
   <string name="morphe_youtube_builtin_appearance_does">Yorug\', qorong\'i mavzuni tanlaydi yoki telefoningiz sozlamalariga moslashadi.</string>

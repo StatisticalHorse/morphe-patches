@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">আমার প্রিসেট</string>
+  <string name="morphe_glass_navigation_bar_preset_save">আমার প্রিসেট হিসেবে সংরক্ষণ করুন</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">আমার প্রিসেট সরিয়ে ফেলুন</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">আমার প্রিসেট হিসেবে সংরক্ষিত হয়েছে</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">আমার প্রিসেট সরিয়ে ফেলা হয়েছে</string>
   <string name="morphe_glass_navigation_bar_readability_title">পঠনযোগ্যতা</string>
   <string name="morphe_glass_navigation_bar_readability_summary">হালকা ফ্রস্টেড গ্লাসের পেছনের পেজটিকে উজ্জ্বল করে এবং গাঢ় গ্লাসের পেছনের পেজটিকে অন্ধকার করে, যাতে আইকন এবং লেবেলগুলো স্পষ্ট থাকে</string>
   <string name="morphe_glass_navigation_bar_refraction_title">রিফ্রাকশন</string>

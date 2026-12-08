@@ -1246,6 +1246,15 @@ Einstellungen → Wiedergabe (oder Automatische Wiedergabe) → Nächstes Video 
   <string name="morphe_hide_view_count_summary">"Einschränkungen:
 • Shorts-Reihen können weiterhin Aufrufzahlen anzeigen
 • Diese Funktion funktioniert nicht mit dem Automotive-Formfaktor"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Schaltfläche „Kanal ansehen“ ausblenden</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Schaltfläche „Kanal besuchen“ ausblenden</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Schaltfläche \'Zur Community\' ausblenden</string>
   <string name="morphe_hide_web_search_results_title">Web-Suchergebnisse ausblenden</string>
   <string name="morphe_hide_web_search_results_summary">Blendet den Abschnitt „Ergebnisse aus dem Web“ aus den Suchergebnissen aus</string>
   <string name="morphe_hide_you_may_like_section_title">Bereich „Das könnte dir gefallen“ ausblenden</string>
@@ -2390,7 +2399,7 @@ Die automatische Aufzeichnung stoppt im Inkognito-Modus, wenn die Kontoidentitä
   <string name="morphe_custom_playback_speeds_parse_exception">Ungültige benutzerdefinierte Wiedergabegeschwindigkeiten</string>
   <string name="morphe_custom_speed_menu_title">Benutzerdefiniertes Wiedergabegeschwindigkeitsmenü</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Audio-Tonhöhensteuerung aktivieren</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Stimmen klingen bei beschleunigter Wiedergabe zu hoch oder wie bei einem Eichhörnchen</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Stimmen klingen hoch oder wie Streifenhörnchen, wenn sie beschleunigt werden</string>
   <string name="morphe_playback_audio_time_stretching_title">Audio-Time-Stretching</string>
   <string name="morphe_playback_audio_time_stretching_summary">Ermöglicht die unabhängige Einstellung von Geschwindigkeit und Tonhöhe, kann jedoch zu Audioartefakten führen</string>
   <string name="morphe_restore_old_speed_menu_title">Altes Wiedergabegeschwindigkeitsmenü wiederherstellen</string>
@@ -2515,7 +2524,7 @@ Tippe hier, um OpenRouter.ai zu öffnen"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA-Community-Tracks verwenden libass für erstellte Stile und Animationen. Ihr Layout folgt dem Skript und nicht den normalen Erscheinungsbild-Steuerungen. Fehlende Schriftarten können das Ergebnis verändern. Wenn die nativen Bibliotheken nicht geladen werden können, wie etwa bei einigen Root-Installationen, werden diese Tracks nicht aufgeführt.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">z. B. Shorts ausblenden, gesponserte Segmente überspringen, Autoplay von Videos stoppen</string>
-  <string name="morphe_settings_assistant_offtopic_note">Ich finde nur Einstellungen zum Anpassen und Modifizieren der YouTube-App. Versuche es mit etwas wie \"Shorts ausblenden\" oder \"gesponserte Segmente überspringen\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Ich finde nur Einstellungen zum Anpassen und Modden der YouTube-App. Versuche es mit etwas wie \"Shorts ausblenden\" oder \"gesponserte Segmente überspringen\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Darstellung</string>
   <string name="morphe_youtube_builtin_appearance_path">Einstellungen &gt; Allgemein &gt; Erscheinungsbild</string>
   <string name="morphe_youtube_builtin_appearance_does">Wählt ein helles oder dunkles Design oder folgt den Einstellungen Ihres Telefons.</string>

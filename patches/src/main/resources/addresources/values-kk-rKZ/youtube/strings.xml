@@ -1246,6 +1246,15 @@ Android қолжетімділік параметрлері және жария�
   <string name="morphe_hide_view_count_summary">"Шектеулер:
 • Shorts сөрелерінде қаралым саны әлі де көрсетілуі мүмкін
 • Автомобиль интерфейсімен жұмыс істемейді"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\"Арнаны қарау\" батырмасын жасыру</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\"Арнаға бару\" батырмасын жасыру</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">\"Қауымдастыққа бару\" батырмасын жасыру</string>
   <string name="morphe_hide_web_search_results_title">Веб-іздеу нәтижелерін жасыру</string>
   <string name="morphe_hide_web_search_results_summary">Іздеу нәтижелерінен \"Веб-желідегі нәтиже\" бөлімін жасырады</string>
   <string name="morphe_hide_you_may_like_section_title">\"Сізге ұнауы мүмкін\" бөлімін жасыру</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">Ойнатудың жарамсыз жеке жылдамдықтары</string>
   <string name="morphe_custom_speed_menu_title">Ойнату жылдамдығының жеке мәзірі</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Аудио тон басқаруын қосу</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Жылдамдық артқанда дауыстар жоғары тонды немесе chipmunk-тарға ұқсайды</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Жылдамдық артқанда дауыстар жоғары әуенді немесе белгілі бір жануарлардың дауысына ұқсап шығады</string>
   <string name="morphe_playback_audio_time_stretching_title">Аудио уақытын созу</string>
   <string name="morphe_playback_audio_time_stretching_summary">Жылдамдықты және тонды тәуелсіз баптауға мүмкіндік береді, бұл аудио артефакттарына әкелуі мүмкін</string>
   <string name="morphe_restore_old_speed_menu_title">Ойнату жылдамдығының ескі мәзірін қалпына келтіру</string>
@@ -2515,7 +2524,7 @@ OpenRouter.ai сайтына өту үшін осы жерді басыңыз"</
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA қауымдастық жолопжазбалары авторлық стильдер мен анимациялар үшін libass қолданады. Олардың макеті әдеттегі сыртқы görünіс бақылауларынан гөрі скриптке сәйкес келеді. Қажетті шрифттердің жоқтығы нәтижені өзгертуі мүмкін. Егер кейбір root орнатулардағыдай жергілікті кітапханалар жүктелмесе, бұл жолопжазбалар тізімде көрсетілмейді.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">мысалы, Shorts-ты жасыру, жарнамалық сегменттерді өткізіп жіберу, бейнелердің автоматты түрде қосылуын тоқтату</string>
-  <string name="morphe_settings_assistant_offtopic_note">Мен тек YouTube қолданбасын бейімдеу және модификациялау үшін баптауларды таба аламын. \"Shorts-ты жасыру\" немесе \"жарнамалық сегменттерді өткізіп жіберу\" сияқты нәрсені көріңіз.</string>
+  <string name="morphe_settings_assistant_offtopic_note">Мен тек YouTube қолданбасын баптауға және модификациялауға арналған параметрлерді табамын. \"Shorts-ты жасыру\" немесе \"жарнамалық бөлімдерді өткізу\" сияқты нәрселерді байқап көріңіз.</string>
   <string name="morphe_youtube_builtin_appearance_title">Сыртқы түрі</string>
   <string name="morphe_youtube_builtin_appearance_path">Баптаулар &gt; Жалпы &gt; Сыртқы түрі</string>
   <string name="morphe_youtube_builtin_appearance_does">Ашық немесе қою тақырыпты таңдайды немесе телефоныңыздың баптауларына сәйкес келеді.</string>

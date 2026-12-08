@@ -1244,6 +1244,15 @@ Android 無障礙設定和發行商刻意設定的位置可能會優先於此設
   <string name="morphe_hide_view_count_summary">"限制：
 • Shorts 專區可能仍會顯示觀看次數
 • 此功能不適用於汽車版面配置"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">隱藏「查看頻道」按鈕</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">隱藏「造訪頻道」按鈕</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">隱藏「造訪社群」按鈕</string>
   <string name="morphe_hide_web_search_results_title">隱藏網頁搜尋結果</string>
   <string name="morphe_hide_web_search_results_summary">隱藏搜尋結果中的「來自網路的結果」區段</string>
   <string name="morphe_hide_you_may_like_section_title">隱藏「你可能會喜歡」區塊</string>
@@ -2387,7 +2396,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">自訂播放速度格式不正確</string>
   <string name="morphe_custom_speed_menu_title">自訂播放速度選單</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">啟用音訊音調控制</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">加速播放時，聲音會變得尖銳或像花栗鼠一樣</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">加速播放時，聲音聽起來很高亢或像花栗鼠</string>
   <string name="morphe_playback_audio_time_stretching_title">音訊時間拉伸</string>
   <string name="morphe_playback_audio_time_stretching_summary">允許獨立設定速度和音調，可能會造成音訊失真</string>
   <string name="morphe_restore_old_speed_menu_title">復原舊版播放速度選單</string>
@@ -2512,7 +2521,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA 社群軌道使用 libass 來處理作者定義的樣式與動畫。其佈局遵循指令碼而非一般的外觀控制項。缺少字體可能會改變結果。如果無法載入原生函式庫，例如在某些 Root 安裝的情況下，則不會列出這些軌道。</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">例如：隱藏 Shorts、跳過贊助片段、停止影片自動播放</string>
-  <string name="morphe_settings_assistant_offtopic_note">我只能找到自訂和修改 YouTube 應用程式的設定。請嘗試像 \"隱藏 Shorts\" 或 \"跳過贊助片段\" 之類的指令。</string>
+  <string name="morphe_settings_assistant_offtopic_note">我只能找到自訂和修改 YouTube 應用程式的設定。請嘗試例如 \"隱藏 Shorts\" 或 \"跳過贊助片段\"。</string>
   <string name="morphe_youtube_builtin_appearance_title">外觀</string>
   <string name="morphe_youtube_builtin_appearance_path">設定 &gt; 一般 &gt; 外觀</string>
   <string name="morphe_youtube_builtin_appearance_does">選擇淺色或深色主題，或跟隨您的手機設定。</string>

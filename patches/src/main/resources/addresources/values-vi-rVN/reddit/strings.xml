@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Thiết lập của tôi</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Lưu thành Thiết lập của tôi</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Xóa Thiết lập của tôi</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Đã lưu thành Thiết lập của tôi</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Đã xóa Thiết lập của tôi</string>
   <string name="morphe_glass_navigation_bar_readability_title">Khả năng đọc</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Làm sáng trang phía sau kính mờ sáng và làm tối trang phía sau kính tối, để các biểu tượng và nhãn luôn rõ ràng</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Khúc xạ</string>

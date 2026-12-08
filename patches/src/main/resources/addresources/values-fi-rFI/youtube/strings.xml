@@ -1246,6 +1246,15 @@ Asetukset → Toisto (tai Automaattinen toisto) → Toista seuraava video"</stri
   <string name="morphe_hide_view_count_summary">"Rajoitukset:
 • Shorts-hyllyt saattavat edelleen näyttää katselukertoja
 • Ei toimi ajoneuvo-käyttöliittymäasettelussa"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Piilota \"Näytä kanava\" -painike</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Piilota \"Vieraile kanavalla\" -painike</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Piilota \"Tutustu yhteisöön\" -painike</string>
   <string name="morphe_hide_web_search_results_title">Piilota verkkohakutulokset</string>
   <string name="morphe_hide_web_search_results_summary">Piilottaa ’Tulokset verkosta’ -osion hakutuloksista</string>
   <string name="morphe_hide_you_may_like_section_title">Piilota \'Saattaisit pitää\' -osio</string>
@@ -2515,7 +2524,7 @@ Napauta tästä avataksesi OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA-yhteisöraiteet käyttävät libass-kirjastoa tyylien ja animaatioiden toteuttamiseen. Niiden asettelu noudattaa skriptiä tavallisten ulkoasuasetusten sijaan. Puuttuvat fontit voivat vaikuttaa lopputulokseen. Jos natiivikirjastoja ei voida ladata, kuten joissakin root-asennuksissa, näitä raitoja ei näytetä.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">esim. piilota Shorts, ohita sponsoroidut osiot, estä videoiden automaattinen toisto</string>
-  <string name="morphe_settings_assistant_offtopic_note">Löydän vain asetuksia YouTube-sovelluksen mukauttamiseen ja modifiointiin. Kokeile esimerkiksi \"piilota Shorts\" tai \"ohita sponsoroidut osiot\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Löydän vain asetuksia YouTube-sovelluksen mukauttamiseen ja modifiointiin. Kokeile esimerkiksi \"piilota Shorts\" tai \"ohita sponsoroidut osuudet\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Ulkoasu</string>
   <string name="morphe_youtube_builtin_appearance_path">Asetukset &gt; Yleiset &gt; Ulkoasu</string>
   <string name="morphe_youtube_builtin_appearance_does">Valitsee vaalean tai tumman teeman tai seuraa puhelimesi asetuksia.</string>

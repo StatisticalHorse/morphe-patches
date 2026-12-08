@@ -1246,6 +1246,15 @@ Tetapan → Main balik (atau Main automatik) → Main automatik video seterusnya
   <string name="morphe_hide_view_count_summary">"Batasan:
 • Laci Shorts mungkin masih menunjukkan kiraan tontonan
 • Tidak berfungsi dengan tataletak automotif"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Sembunyikan butang \'Lihat saluran\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Sembunyikan butang \'Lawat saluran\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Sembunyikan butang \'Lawat Komuniti\'</string>
   <string name="morphe_hide_web_search_results_title">Sorokkan hasil carian web</string>
   <string name="morphe_hide_web_search_results_summary">Sembunyikan bahagian \'Hasil daripada web\' daripada hasil carian</string>
   <string name="morphe_hide_you_may_like_section_title">Sembunyikan bahagian \'Anda mungkin suka\'</string>
@@ -2390,7 +2399,7 @@ Rakaman automatik terhenti dalam mod inkognito, apabila identiti akaun tidak ter
   <string name="morphe_custom_playback_speeds_parse_exception">Kelajuan main balik tersuai tidak sah</string>
   <string name="morphe_custom_speed_menu_title">Menu kelajuan main balik tersuai</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Dayakan kawalan pic audio</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Suara kedengaran bernada tinggi atau seperti chipmunk apabila dipercepatkan</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Suara kedengaran bernada tinggi atau seperti tupai apabila dipercepatkan</string>
   <string name="morphe_playback_audio_time_stretching_title">Regangan masa audio</string>
   <string name="morphe_playback_audio_time_stretching_summary">Membenarkan penetapan kelajuan dan pic secara berasingan, mungkin menyebabkan artifak audio</string>
   <string name="morphe_restore_old_speed_menu_title">Pulihkan menu kelajuan main balik lama</string>
@@ -2515,7 +2524,7 @@ Ketik di sini untuk membuka OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">Jejak komuniti ASS/SSA menggunakan libass untuk gaya dan animasi yang dihasilkan. Susun aturnya mengikut skrip dan bukannya kawalan rupa biasa. Fon yang hilang mungkin mengubah hasilnya. Jika pustaka asli tidak dapat dimuatkan, seperti pada beberapa pemasangan root, jejak ini tidak disenaraikan.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">cth. sembunyikan Shorts, langkau segmen ditaja, hentikan putaran automatik video</string>
-  <string name="morphe_settings_assistant_offtopic_note">Saya hanya menemui tetapan untuk menyesuaikan dan mengubah suai aplikasi YouTube. Cuba sesuatu seperti \"sembunyikan Shorts\" atau \"langkau segmen ditaja\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Saya hanya menemui tetapan untuk menyesuaikan dan mengubah suai aplikasi YouTube. Cuba sesuatu seperti \"sorok Shorts\" atau \"langkau segmen tajaan\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Penampilan</string>
   <string name="morphe_youtube_builtin_appearance_path">Tetapan &gt; Umum &gt; Rupa</string>
   <string name="morphe_youtube_builtin_appearance_does">Memilih tema cerah atau gelap, atau mengikut tetapan telefon anda.</string>

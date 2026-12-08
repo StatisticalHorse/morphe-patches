@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Presetê min</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Wekî Presetê min save bike</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Presetê min jê bibe</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Wekî Presetê min hat save kirin</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Presetê min hat jêbirin</string>
   <string name="morphe_glass_navigation_bar_readability_title">Xwendin</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Rûpela li pişt camê yê şopandî yê ronî ronî dike û ya li pişt camê yê tarî tarî dike, da ku îkon û navnîşan zelal bimînin</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Refraksyona ronahiyê</string>

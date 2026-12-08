@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">إعداداتي المسبقة</string>
+  <string name="morphe_glass_navigation_bar_preset_save">حفظ كإعداداتي المسبقة</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">إزالة إعداداتي المسبقة</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">تم الحفظ كإعداداتي المسبقة</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">تمت إزالة إعداداتي المسبقة</string>
   <string name="morphe_glass_navigation_bar_readability_title">وضوح القراءة</string>
   <string name="morphe_glass_navigation_bar_readability_summary">تفتّح الصفحة خلف الزجاج المضبب الفاتح وتجعلها داكنة خلف الزجاج الداكن، لتبقى الأيقونات والتسميات واضحة</string>
   <string name="morphe_glass_navigation_bar_refraction_title">انكسار</string>

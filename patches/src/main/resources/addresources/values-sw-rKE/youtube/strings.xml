@@ -1246,6 +1246,15 @@ Settings → Playback (au Autoplay) → Autoplay next video"</string>
   <string name="morphe_hide_view_count_summary">"Vikomo:
 • Rafu za Shorts bado zinaweza kuonyesha idadi ya utazamaji
 • Haifanyi kazi na mpangilio wa gari"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Ficha kitufe cha \"Angalia chaneli\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Ficha kitufe cha \"Tembelea chaneli\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Ficha kitufe cha \"Tembelea Jumuiya\"</string>
   <string name="morphe_hide_web_search_results_title">Ficha matokeo ya utafutaji wa wavuti</string>
   <string name="morphe_hide_web_search_results_summary">Huficha sehemu ya \'Matokeo kutoka kwenye wavuti\' kutoka kwenye matokeo ya utafutaji</string>
   <string name="morphe_hide_you_may_like_section_title">Ficha sehemu ya \'Unaweza kupenda\'</string>
@@ -2390,7 +2399,7 @@ Kurekodi kiotomatiki kunasimama katika hali ya incognito, wakati utambulisho wa 
   <string name="morphe_custom_playback_speeds_parse_exception">Kasi za uchezaji za kulingana na hitaji haziko sahihi</string>
   <string name="morphe_custom_speed_menu_title">Menyu ya kasi ya uchezaji ya kulingana na hitaji</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Washa vidhibiti vya pitch ya sauti</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Sauti zinakuwa na sauti ya juu au kama za chipmunks zinapoongezewa kasi</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Sauti husikika kuwa za juu sana au kama za chipmunks zinapoongezwa kasi</string>
   <string name="morphe_playback_audio_time_stretching_title">Kunyoosha muda wa sauti</string>
   <string name="morphe_playback_audio_time_stretching_summary">Inaruhusu kuweka kasi na pitch bila kutegemeana, inaweza kusababisha hitilafu za sauti</string>
   <string name="morphe_restore_old_speed_menu_title">Rudisha menyu ya zamani ya kasi ya uchezaji</string>
@@ -2515,7 +2524,7 @@ Gusa hapa kufungua OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">Njia za jamii za ASS/SSA hutumia libass kwa mitindo na uhuishaji zilizoundwa. Mpangilio wao hufuata script badala ya vidhibiti vya kawaida vya mwonekano. Fonti zinazokosekana zinaweza kubadilisha matokeo. Ikiwa maktaba asilia haziwezi kupakiwa, kama vile kwenye baadhi ya usakinishaji wa root, njia hizi haziorodheshwi.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">k.m. ficha Shorts, ruka sehemu za udhamini, zuia video kujiendesha zenyewe</string>
-  <string name="morphe_settings_assistant_offtopic_note">Ninapata mipangilio ya kubadilisha na kurekebisha programu ya YouTube pekee. Jaribu kitu kama \"ficha Shorts\" au \"ruka sehemu za udhamini\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Ninapata tu mipangilio ya kubadilisha na kurekebisha programu ya YouTube. Jaribu kitu kama \"ficha Shorts\" au \"ruka sehemu zilizodhaminiwa\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Mwonekano</string>
   <string name="morphe_youtube_builtin_appearance_path">Mipangilio &gt; Jumla &gt; Mwonekano</string>
   <string name="morphe_youtube_builtin_appearance_does">Huchagua mandhari ya mwanga au giza, au hufuata simu yako.</string>

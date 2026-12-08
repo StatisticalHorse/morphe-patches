@@ -1246,6 +1246,15 @@ Android 辅助功能设置和发布商的刻意放置可能会优先生效。通
   <string name="morphe_hide_view_count_summary">"限制：
 • Shorts 专区可能仍会显示观看次数
 • 不适用于车载布局"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">隐藏“查看频道”按钮</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">隐藏“访问频道”按钮</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">隐藏“访问社区”按钮</string>
   <string name="morphe_hide_web_search_results_title">隐藏网页搜索结果</string>
   <string name="morphe_hide_web_search_results_summary">隐藏搜索结果中的“网页搜索结果”部分</string>
   <string name="morphe_hide_you_may_like_section_title">隐藏“您可能喜欢”的部分</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">自定义播放速度无效</string>
   <string name="morphe_custom_speed_menu_title">自定义播放速度菜单</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">启用音频音高控制</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">加速播放时声音变得尖锐或像花栗鼠一样</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">加速播放时，声音听起来很高亢或像花栗鼠一样</string>
   <string name="morphe_playback_audio_time_stretching_title">音频时间拉伸</string>
   <string name="morphe_playback_audio_time_stretching_summary">支持独立调节速度和音高，可能会造成音频失真</string>
   <string name="morphe_restore_old_speed_menu_title">恢复旧版播放速度菜单</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA 社区轨道使用 libass 来实现自定义样式和动画。其布局遵循脚本而非常规外观控件。缺失字体可能会改变呈现结果。如果无法加载原生库，例如在某些 root 安装环境下，这些轨道将不会被列出。</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">例如：隐藏 Shorts、跳过赞助片段、停止视频自动播放</string>
-  <string name="morphe_settings_assistant_offtopic_note">我只能找到用于自定义和修改 YouTube 应用的设置。请尝试输入 \"隐藏 Shorts\" 或 \"跳过赞助片段\"。</string>
+  <string name="morphe_settings_assistant_offtopic_note">我只能找到自定义和修改 YouTube 应用的设置。请尝试输入如 \"隐藏 Shorts\" 或 \"跳过赞助片段\" 之类的词。</string>
   <string name="morphe_youtube_builtin_appearance_title">外观</string>
   <string name="morphe_youtube_builtin_appearance_path">设置 &gt; 常规 &gt; 外观</string>
   <string name="morphe_youtube_builtin_appearance_does">选择浅色或深色主题，或跟随系统设置。</string>

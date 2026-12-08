@@ -1247,6 +1247,15 @@ Android 접근성 설정 및 게시자의 의도적인 배치가 우선 적용�
   <string name="morphe_hide_view_count_summary">"제한 사항:
 • Shorts 선반에서 조회수가 계속 표시될 수 있습니다
 • 이 기능은 오토모티브 레이아웃에서 작동하지 않습니다"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\'채널 보기\' 버튼 숨기기</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\'채널 방문\' 버튼 숨기기</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">커뮤니티 방문 버튼 숨기기</string>
   <string name="morphe_hide_web_search_results_title">웹 검색 결과 숨기기</string>
   <string name="morphe_hide_web_search_results_summary">검색 결과에서 웹 검색 결과 섹션을 숨깁니다</string>
   <string name="morphe_hide_you_may_like_section_title">추천 콘텐츠 섹션 숨기기</string>
@@ -2391,7 +2400,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">잘못된 사용자 정의 재생 속도 값입니다</string>
   <string name="morphe_custom_speed_menu_title">사용자 정의 동영상 재생 속도 활성화하기</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">오디오 피치 컨트롤 활성화하기</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">배속 재생 시 목소리가 높게 들리거나 다람쥐 소리처럼 들립니다</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">속도를 높였을 때 목소리가 고음으로 들리거나 다람쥐 목소리처럼 들립니다</string>
   <string name="morphe_playback_audio_time_stretching_title">오디오 시간 늘리기</string>
   <string name="morphe_playback_audio_time_stretching_summary">속도와 피치를 서로 독립적으로 설정할 수 있습니다. 오디오에 잡음이나 음질 저하 등의 왜곡이 발생할 수 있습니다</string>
   <string name="morphe_restore_old_speed_menu_title">이전 동영상 재생 속도 메뉴 복원하기</string>
@@ -2516,7 +2525,7 @@ API 키는 절대로 다른 사람과 공유해서는 안 됩니다. API 키에 
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA 커뮤니티 트랙은 작성된 스타일과 애니메이션을 위해 libass를 사용합니다. 레이아웃은 일반적인 모양 제어보다는 스크립트를 따릅니다. 글꼴이 없는 경우 결과가 달라질 수 있습니다. 일부 루팅 설치와 같이 네이티브 라이브러리를 로드할 수 없는 경우, 이러한 트랙은 목록에 표시되지 않습니다.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">예: Shorts 숨기기, 스폰서 구간 건너뛰기, 동영상 자동 재생 중지</string>
-  <string name="morphe_settings_assistant_offtopic_note">YouTube 앱을 맞춤 설정하고 수정하는 설정만 찾을 수 있습니다. \"Shorts 숨기기\" 또는 \"스폰서 구간 건너뛰기\"와 같이 입력해 보세요.</string>
+  <string name="morphe_settings_assistant_offtopic_note">YouTube 앱을 맞춤 설정하고 수정하는 설정만 찾을 수 있습니다. \"Shorts 숨기기\"나 \"스폰서 구간 건너뛰기\"와 같은 설정을 시도해 보세요.</string>
   <string name="morphe_youtube_builtin_appearance_title">디자인</string>
   <string name="morphe_youtube_builtin_appearance_path">설정 &gt; 일반 &gt; 디자인</string>
   <string name="morphe_youtube_builtin_appearance_does">라이트 또는 다크 테마를 선택하거나 휴대전화 설정을 따릅니다.</string>

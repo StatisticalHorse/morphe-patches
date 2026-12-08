@@ -1246,6 +1246,15 @@ Inställningar → Uppspelning (eller Autouppspelning) → Autouppspela nästa v
   <string name="morphe_hide_view_count_summary">"Begränsningar:
 • Shorts-hyllor kan fortfarande visa antalet visningar
 • Fungerar inte med billayouten"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Dölj knappen \"Visa kanal\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Dölj knappen \"Besök kanal\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Dölj knappen Besök communityn</string>
   <string name="morphe_hide_web_search_results_title">Dölj sökresultat från webben</string>
   <string name="morphe_hide_web_search_results_summary">Döljer avsnittet Resultat från webben i sökresultaten</string>
   <string name="morphe_hide_you_may_like_section_title">Dölj avsnittet Du kanske gillar</string>
@@ -2390,7 +2399,7 @@ Automatisk inspelning stoppas i inkognito-läge, när kontots identitet inte är
   <string name="morphe_custom_playback_speeds_parse_exception">Ogiltiga anpassade uppspelningshastigheter</string>
   <string name="morphe_custom_speed_menu_title">Anpassad meny för uppspelningshastighet</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Aktivera kontroller för ljudtonhöjd</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Röster låter gälla eller som ekorrar när hastigheten ökas</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Röster låter gälla eller som ekorrar när de spelas upp i snabbspolning</string>
   <string name="morphe_playback_audio_time_stretching_title">Ljudtidsutsträckning</string>
   <string name="morphe_playback_audio_time_stretching_summary">Tillåter att ställa in hastighet och tonhöjd oberoende, kan orsaka ljudartefakter</string>
   <string name="morphe_restore_old_speed_menu_title">Återställ gammal meny för uppspelningshastighet</string>
@@ -2515,7 +2524,7 @@ Tryck här för att öppna OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA community-spår använder libass för skapade stilar och animationer. Deras layout följer skriptet snarare än vanliga utseendekontroller. Saknade typsnitt kan ändra resultatet. Om de inhemska biblioteken inte kan laddas, som vid vissa root-installationer, listas inte dessa spår.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">t.ex. dölj Shorts, hoppa över sponsrade segment, stoppa automatisk uppspelning av videor</string>
-  <string name="morphe_settings_assistant_offtopic_note">Jag hittar bara inställningar för att anpassa och modifiera YouTube-appen. Prova något i stil med \"dölj Shorts\" eller \"hoppa över sponsrade segment\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Jag hittar bara inställningar för att anpassa och modifiera YouTube-appen. Prova något som \"dölj Shorts\" eller \"hoppa över sponsrade segment\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Utseende</string>
   <string name="morphe_youtube_builtin_appearance_path">Inställningar &gt; Allmänt &gt; Utseende</string>
   <string name="morphe_youtube_builtin_appearance_does">Väljer ett ljust eller mörkt tema, eller följer din telefon.</string>

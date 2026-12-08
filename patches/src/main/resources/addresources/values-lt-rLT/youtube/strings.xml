@@ -1246,6 +1246,15 @@ Nustatymai → Atkūrimas (arba Automatinis atkūrimas) → Automatiškai leisti
   <string name="morphe_hide_view_count_summary">"Apribojimai:
 • Shorts lentynose vis tiek gali būti rodomi peržiūrų skaičiai
 • Neveikia naudojant automobilių išdėstymą"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Slėpti mygtuką „Peržiūrėti kanalą“</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Slėpti mygtuką „Apsilankyti kanale“</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Slėpti mygtuką „Apsilankyti bendruomenėje“</string>
   <string name="morphe_hide_web_search_results_title">Slėpti interneto paieškos rezultatus</string>
   <string name="morphe_hide_web_search_results_summary">Paslepia skiltį „Rezultatas iš interneto“ paieškos rezultatuose</string>
   <string name="morphe_hide_you_may_like_section_title">Slėpti skiltį „Jums gali patikti“</string>
@@ -2390,7 +2399,7 @@ Automatinis įrašymas sustabdomas slaptajame režime, kai paskyros tapatybė ne
   <string name="morphe_custom_playback_speeds_parse_exception">Neteisingi pasirinktiniai atkūrimo greičiai</string>
   <string name="morphe_custom_speed_menu_title">Pasirinktinio atkūrimo greičio meniu</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Įgalinti garso aukščio valdiklius</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Paspartinus vaizdo įrašą, balsai skamba per aukštai arba primena vaupelius</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Pasteigiant, balsai skamba per aukštai arba kaip vaupukai</string>
   <string name="morphe_playback_audio_time_stretching_title">Garso laiko tempimas</string>
   <string name="morphe_playback_audio_time_stretching_summary">Leidžia greitį ir aukštį nustatyti nepriklausomai; gali atsirasti garso artefaktų</string>
   <string name="morphe_restore_old_speed_menu_title">Atkurti senąjį atkūrimo greičio meniu</string>
@@ -2515,7 +2524,7 @@ Spustelėkite čia, kad atidarytumėte OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA bendruomenės takeliuose naudojama \"libass\" autoriaus stiliai ir animacijos. Jų išdėstymas laikosi skripto, o ne įprastų išvaizdos valdymo nustatymų. Trūkstami šriftai gali pakeisti rezultatą. Jei nepavyksta įkrauti vietinių bibliotekų (pavyzdžiui, kai įdiegiama root teisėmis), šie takeliai nėra rodomi.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">pvz., slėpti Shorts, praleisti rėmiamus segmentus, sustabdyti vaizdo įrašų automatinį paleidimą</string>
-  <string name="morphe_settings_assistant_offtopic_note">Randu tik nustatymus, leidžiančius pritaikyti ir modifikuoti „YouTube“ programėlę. Išbandykite kažką panašaus į „slėpti Shorts“ arba „praleisti rėmiamus segmentus“.</string>
+  <string name="morphe_settings_assistant_offtopic_note">Randu tik nustatymus, leidžiančius pritaikyti ir modifikuoti \"YouTube\" programėlę. Pabandykite ką nors panašaus į \"slėpti Shorts\" arba \"praleisti sponsoruotas dalis\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Išvaizda</string>
   <string name="morphe_youtube_builtin_appearance_path">Nustatymai &gt; Bendrieji &gt; Išvaizda</string>
   <string name="morphe_youtube_builtin_appearance_does">Pasirinkite šviesią arba tamsią temą arba sekite telefono nustatymus.</string>

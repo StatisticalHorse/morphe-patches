@@ -1246,6 +1246,15 @@ Android-ის ხელმისაწვდომობის პარამ�
   <string name="morphe_hide_view_count_summary">"შეზღუდვები:
 • Shorts-ის თაროებზე შესაძლოა კვლავ ჩანდეს ნახვების რაოდენობა
 • არ მუშაობს ავტომობილის განლაგებასთან"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">ღილაკის \"არხის ნახვა\" დამალვა</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">ღილაკის \"არხის mengunjungiლი\" დამალვა</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">ღილაკის \"თემის mengunjungiლი\" დამალვა</string>
   <string name="morphe_hide_web_search_results_title">ვებ-ძიების შედეგების დამალვა</string>
   <string name="morphe_hide_web_search_results_summary">მალავს სექციას \'Result from the web\' ძიების შედეგებიდან</string>
   <string name="morphe_hide_you_may_like_section_title">სექციის \"შესაძლოა მოგეწონოთ\" დამალვა</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">არასწორი მორგებული დაკვრის სიჩქარეები</string>
   <string name="morphe_custom_speed_menu_title">მორგებული დაკვრის სიჩქარის მენიუ</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">აუდიო ტონალობის მართვის ჩართვა</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">გა속რებულ რეჟიმში ხმები ზედა ტონალობით ან ციპმენკების მსგავსად ისმება</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">გა속რებულ რეჟიმში ხმები ძალიან მაღალტონურია ან ჰგავს ციპმუნკების ხმებს</string>
   <string name="morphe_playback_audio_time_stretching_title">აუდიო დროის გაწელვა</string>
   <string name="morphe_playback_audio_time_stretching_summary">საშუალებას გაძლევთ დამოუკიდებლად დააყენოთ სიჩქარე და ტონალობა, რამაც შესაძლოა აუდიოში არტეფაქტები გამოიწვიოს</string>
   <string name="morphe_restore_old_speed_menu_title">დააბრუნეთ დაკვრის სიჩქარის ძველი მენიუ</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA საზოგადოებო ტრეკები იყენებენ libass-ს ავტორისთვის განსაზღვრული სტილებისა და ანიმაციებისთვის. მათი განლაგება მიყვება სკრიპტს და არა ჩვეულ გარეგნულ კონტროლებს. დაკარგვულმა შრიფტებმა შესაძლოა შეცვალოს შედეგი. თუ ნატიური ბიბლიოთეკების ჩატვირთვა შეუძლებელია, მაგალითად, ზოგიერთ root ინსტალაციაზე, ეს ტრეკები სიაში არ ჩნდება.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">მაგ. დამალეთ Shorts, გამოტოვეთ სპონსორირებული სეგმენტები, გათიშეთ ვიდეოების ავტომატური ჩართვა</string>
-  <string name="morphe_settings_assistant_offtopic_note">მე მხოლოდ YouTube აპლიკაციის მორგებისა და მოდიფიკაციის პარამეტრებს ვპოულობ. სცადეთ რამე, როგორიცაა \"დამალეთ Shorts\" ან \"გამოტოვეთ სპონსორირებული სეგმენტები\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">ვპოულობ მხოლოდ YouTube აპლიკაციის მორგებისა და მოდიფიკაციის პარამეტრებს. სცადეთ რამე, როგორიცაა \"Shorts-ის დამალვა\" ან \"სპონსორირებული სეგმენტების გამოტოვება\".</string>
   <string name="morphe_youtube_builtin_appearance_title">გარეგნობა</string>
   <string name="morphe_youtube_builtin_appearance_path">პარამეტრები &gt; ზოგადი &gt; გარეგნული სახე</string>
   <string name="morphe_youtube_builtin_appearance_does">ირჩევს ღია ან მუქ თემას, ან მიყვება თქვენი ტელეფონის პარამეტრებს.</string>

@@ -1246,6 +1246,15 @@ Izilungiselelo → Playback (noma Autoplay) → Autoplay next video"</string>
   <string name="morphe_hide_view_count_summary">"Imikhawulo:
 • Amashelufu e-Shorts angase akhombise izibalo zokubukwa
 • Akusebenzi nohlelo lwe-automotive"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Fihla inkinobho ethi \'Buka ishayishela\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Fihla inkinobho ethi \'Vakashela ishayishela\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Fihla inkinobho ethi \'Vakashela Umphakathi\'</string>
   <string name="morphe_hide_web_search_results_title">Fihla imiphumela yokusesha kuwebhu</string>
   <string name="morphe_hide_web_search_results_summary">Ifihla isigaba se-\'Imiphumela evela kuwebhu\' emiphumeleni yokusesha</string>
   <string name="morphe_hide_you_may_like_section_title">Fihla isigaba sika \'Mhlawumbe ungathanda\'</string>
@@ -2390,7 +2399,7 @@ Ukuqopshwa ngokuzenzakalelayo kuyama ku-incognito, lapho ubunikazi be-account lu
   <string name="morphe_custom_playback_speeds_parse_exception">Isivinini sokudlala esikhethiwe asilungile</string>
   <string name="morphe_custom_speed_menu_title">Imenyu yesivinini sokudlala esikhethiwe</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Vumela izilawulo ze-audio pitch</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Amazwi azwakala ephakeme kakhulu noma afana nama-chipmunks lapho esheshisa</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Amazwi azwakala ephakeme kakhulu noma afana namagundane lapho esheshisa isivinyelo</string>
   <string name="morphe_playback_audio_time_stretching_title">Ukunwebeka kwesikhathi se-audio</string>
   <string name="morphe_playback_audio_time_stretching_summary">Kuvumela ukusetha isivinini ne-pitch ngokuzimele, kungase kubangele amaphutha e-audio</string>
   <string name="morphe_restore_old_speed_menu_title">Buyisela imenyu yakudala yesivinini sokudlala</string>
@@ -2515,7 +2524,7 @@ Thinta lapha ukuvula i-OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">Imikhondo yomphakathi ye-ASS/SSA isebenzisa i-libass ezitayilini nezimvumelelo ezibhalwe. Ukuhleleka kwayo kulandela iskripthi kunokuba kube izilawulo ezijwayelekile zokubonakala. Amafonthi ashodayo angashintsha imiphumela. Uma imayelana nemayelana nemicu yendabuko ingalayithwa, njengaku-root installs ezithile, le mikhondo ayibonakali.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">isib. fihla ama-Shorts, skip iziqeshana ezikhokhelwe, misa amavidiyo azivulayo</string>
-  <string name="morphe_settings_assistant_offtopic_note">Ngithola izilungiselelo zokuhlela nokushintsha i-app ye-YouTube kuphela. Zama okuthile okufana nokuthi \"fihla ama-Shorts\" noma \"skip iziqeshana ezikhokhelwe\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Ngithola izilungiselelo zokuhlela nokushintsha i-app ye-YouTube kuphela. Zama okuthile okunjenge \"fihla i-Shorts\" noma \"skip sponsored segments\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Ukubonakala</string>
   <string name="morphe_youtube_builtin_appearance_path">Izilungiselelo &gt; Jikelele &gt; Ukubukeka</string>
   <string name="morphe_youtube_builtin_appearance_does">Khetha indlela ekhanyayo noma emnyama, noma ilandele ifoni yakho.</string>

@@ -1246,6 +1246,15 @@ Android жеткиликтүүлүк жөндөөлөрү жана баяпчы�
   <string name="morphe_hide_view_count_summary">"Чектөөлөр:
 • Shorts текшелеринде көрүүлөр саны көрсөтүлүшү мүмкүн
 • Автоунаряд макеттери менен иштебейт"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\'Каналды көрүү\' баскычын жашыруу</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\'Каналга өтүү\' баскычын жашыруу</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">\'Коомдоштукка өтүү\' баскычын жашыруу</string>
   <string name="morphe_hide_web_search_results_title">Веб-издөө жыйынтыктарын жашыруу</string>
   <string name="morphe_hide_web_search_results_summary">Издөө натыйжаларынан \"Вебден алынган жыйынтык\" бөлүмүн жашырат</string>
   <string name="morphe_hide_you_may_like_section_title">\"Сизге жагышы мүмкүн\" бөлүмүн жашыруу</string>
@@ -2386,7 +2395,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">Ойнотуу ылдамдыктарынын ыңгайлаштырылган маанилери туура эмес</string>
   <string name="morphe_custom_speed_menu_title">Ойнотуу ылдамдыгынын ыңгайлаштырылган менюсу</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Аудио тембринин башкаруусун күйгүзүү</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Ылдамдыгы жогорулатылганда үндөр өтө жогору же чипмунктардык сыяктуу угулат</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Ылдамдыгын жогорулаттырганда үндөр жогору болуп же чипмунктардыкындай угулат</string>
   <string name="morphe_playback_audio_time_stretching_title">Аудио убакытын чоюу</string>
   <string name="morphe_playback_audio_time_stretching_summary">Ылдамдыкты жана тембрди өз алдынча жөндөөнү мүмкүндүк берет, аудио артефакттарына алып келиши мүмкүн</string>
   <string name="morphe_restore_old_speed_menu_title">Жайылтуу ылдамдыгынын эски менюсун калыбына келтирүү</string>
@@ -2511,7 +2520,7 @@ OpenRouter.ai сайтын ачуу үчүн бул жерди басыңыз"</
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA коомдук тректери автордук стильдер жана анимациялар үчүн libass колдонушат. Алардын жайгашуусу кадырдагы көрүнүш контролдорунан эмес, скриптке ылайык жасалат. Жеткиликтүү эмес шрифттер жыйынтыкты өзгөртүшү мүмкүн. Эгерде жергиликтүү китепканалар жүктөлбөсө, мисалы, айрым root орнотууларда, бул тректер көрсөтүлбөйт.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">мисалы, Shorts видеолорун жашыруу, жарнамалык бөлүктөрдү аттоо, видеолордун автоматтык түрдө ойнотуусун токтотуу</string>
-  <string name="morphe_settings_assistant_offtopic_note">Мен YouTube тиркемесин ыңгайлаштыруу жана модификациялоо үчүн гана жөндөөлөрдү таба алдым. \"Shorts видеолорун жашыруу\" же \"жарнамалык бөлүктөрдү аттоо\" сыяктуу нерселерди байкап көрүңүз.</string>
+  <string name="morphe_settings_assistant_offtopic_note">Мен YouTube тиркемесин ыңгайлаштыруу жана модификациялоо үчүн гана жөндөөлөрдү табам. \"Shorts бөлүгүн жашыруу\" же \"жарнамалык бөлүктөрдү өткөрүү\" сыяктууларды байкап көрүңүз.</string>
   <string name="morphe_youtube_builtin_appearance_title">Сырткы көрүнүш</string>
   <string name="morphe_youtube_builtin_appearance_path">Жөндөөлөр &gt; Жалпы &gt; Сырткы көрүнүш</string>
   <string name="morphe_youtube_builtin_appearance_does">Жарык же караңгы теманы тандайт же телефонуңузду колдойт.</string>

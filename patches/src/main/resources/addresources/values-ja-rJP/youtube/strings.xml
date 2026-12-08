@@ -1246,6 +1246,15 @@ Automotive レイアウト
   <string name="morphe_hide_view_count_summary">"制限事項:
 • ショート欄では、引き続き視聴回数が表示される場合がある
 • Automotive レイアウトでは動作しない"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">「チャンネルを表示」ボタンを非表示</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">「チャンネルにアクセス」ボタンを非表示</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">コミュニティ ボタンを非表示</string>
   <string name="morphe_hide_web_search_results_title">ウェブ検索結果を非表示</string>
   <string name="morphe_hide_web_search_results_summary">検索結果の「ウェブの検索結果」セクションを非表示にします</string>
   <string name="morphe_hide_you_may_like_section_title">検索候補の「おすすめ」セクションを非表示</string>
@@ -2516,7 +2525,7 @@ OpenRouter.aiを開くには、ここをタップしてください"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSAコミュニティトラックは、作成されたスタイルとアニメーションにlibassを使用します。そのレイアウトは、通常の外観コントロールではなくスクリプトに従います。フォントが不足している場合、結果が変わる可能性があります。一部のルートインストールのようにネイティブライブラリをロードできない場合、これらのトラックは表示されません。</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">例：ショートを非表示にする、スポンサーセグメントをスキップする、動画の自動再生を停止する</string>
-  <string name="morphe_settings_assistant_offtopic_note">YouTubeアプリをカスタマイズおよび改造するための設定のみが見つかります。「ショートを非表示にする」や「スポンサーセグメントをスキップする」などを試してください。</string>
+  <string name="morphe_settings_assistant_offtopic_note">YouTubeアプリをカスタマイズしたりMOD化したりするための設定しか見当たりません。「ショートを非表示」や「スポンサーセグメントをスキップ」などを試してみてください。</string>
   <string name="morphe_youtube_builtin_appearance_title">外観</string>
   <string name="morphe_youtube_builtin_appearance_path">設定 &gt; 全般 &gt; デザイン</string>
   <string name="morphe_youtube_builtin_appearance_does">ライトテーマまたはダークテーマを選択するか、デバイスの設定に従います。</string>

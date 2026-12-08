@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Мій набір</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Зберегти як Мій набір</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Видалити Мій набір</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Збережено як Мій набір</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Мій набір видалено</string>
   <string name="morphe_glass_navigation_bar_readability_title">Читабельність</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Посвітлює сторінку за світлим матовим склом і затемнює за темним склом, щоб значки та підписи залишалися чіткими</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Рефракція</string>

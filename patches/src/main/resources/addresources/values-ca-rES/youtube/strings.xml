@@ -1246,6 +1246,15 @@ Configuració → Reproducció (o Reproducció automàtica) → Reproducció aut
   <string name="morphe_hide_view_count_summary">"Limitacions:
 • És possible que els prestatges de Shorts encara mostrin el nombre de visualitzacions
 • No funciona amb la disposició d'automòbil"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Amaga el botó \"Veu el canal\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Amaga el botó \"Visita el canal\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Amaga el botó \"Visita la Comunitat\"</string>
   <string name="morphe_hide_web_search_results_title">Ocultar resultats de cerca web</string>
   <string name="morphe_hide_web_search_results_summary">Amaga la secció \'Resultats de la web\' dels resultats de cerca</string>
   <string name="morphe_hide_you_may_like_section_title">Ocultar la secció \"Potser t\'agradi\"</string>
@@ -2390,7 +2399,7 @@ El registre automàtic s'atura en mode incògnit, quan la identitat del compte n
   <string name="morphe_custom_playback_speeds_parse_exception">Velocitats de reproducció personalitzades no vàlides</string>
   <string name="morphe_custom_speed_menu_title">Menú de velocitat de reproducció personalitzada</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Habilitar els controls de to de l\'àudio</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Les veus son agudes o com ardelles quan s\'acceleren</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Les veus son agudes o semblen ardelles quan s\'acceleren</string>
   <string name="morphe_playback_audio_time_stretching_title">Estirament temporal de l\'àudio</string>
   <string name="morphe_playback_audio_time_stretching_summary">Permet ajustar la velocitat i el to de manera independent, cosa que pot causar artefacts d\'àudio</string>
   <string name="morphe_restore_old_speed_menu_title">Restaura el menú antic de velocitat de reproducció</string>
@@ -2515,7 +2524,7 @@ Toca aquí per obrir OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">Les pistes de la comunitat ASS/SSA utilitzen libass per als estils i animacions d\'autor. El seu layout segueix el guió en lloc dels controls d\'aparença normals. Les fonts totals poden canviar el resultat. Si les biblioteques natives no es poden carregar, com passa en algunes instal·lacions root, aquestes pistes no s\'enumeren.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">p. ex. ocultar Shorts, saltar segments patrocinats, aturar la reproducció automàtica de vídeos</string>
-  <string name="morphe_settings_assistant_offtopic_note">Només trobo ajustos per personalitzar i modificar l\'aplicació de YouTube. Prova alguna cosa com \"ocultar Shorts\" o \"saltar segments patrocinats\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Només trobo configuracions per personalitzar i modificar l\'aplicació de YouTube. Prova alguna cosa com \"ocultar Shorts\" o \"saltar segments patrocinats\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Aparença</string>
   <string name="morphe_youtube_builtin_appearance_path">Configuració &gt; General &gt; Aparença</string>
   <string name="morphe_youtube_builtin_appearance_does">Tria un tema clar o fosc, o segueix el del telèfon.</string>

@@ -1246,6 +1246,15 @@ Nastavenia → Prehrávanie (alebo Automatické prehrávanie) → Automaticky pr
   <string name="morphe_hide_view_count_summary">"Obmedzenia:
 • V policiach Shorts sa môžu stále zobrazovať počty zobrazení
 • Nefunguje s rozložením pre automobily"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Skryť tlačidlo „Zobraziť kanál“</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Skryť tlačidlo „Navštíviť kanál“</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Skryť tlačidlo „Navštíviť komunitu“</string>
   <string name="morphe_hide_web_search_results_title">Skryť výsledky vyhľadávania na webe</string>
   <string name="morphe_hide_web_search_results_summary">Skryje časť „Výsledok z webu“ z výsledkov vyhľadávania</string>
   <string name="morphe_hide_you_may_like_section_title">Skryť sekciu \'Môže sa vám páčiť\'</string>
@@ -2390,7 +2399,7 @@ Automatické zaznamenávanie sa zastaví v režime inkognito, keď nie je dostup
   <string name="morphe_custom_playback_speeds_parse_exception">Neplatné vlastné rýchlosti prehrávania</string>
   <string name="morphe_custom_speed_menu_title">Vlastné menu rýchlosti prehrávania</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Povoliť ovládanie výšky zvuku</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Hlasy ziaću pri zrýchlení prehrávania</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Hlasy pri zrýchlení zniačia vysoký tón alebo zniačia ako veveričky</string>
   <string name="morphe_playback_audio_time_stretching_title">Časové pretiahanie zvuku</string>
   <string name="morphe_playback_audio_time_stretching_summary">Umožňuje nezávisle nastavovať rýchlosť a výšku zvuku, čo môže spôsobiť artefakty zvuku</string>
   <string name="morphe_restore_old_speed_menu_title">Obnoviť staré menu rýchlosti prehrávania</string>
@@ -2515,7 +2524,7 @@ Ak chcete pokračovať v používaní prekladov, prepnite sa na iného poskytova
   <string name="morphe_captions_about_community_ass_summary">Komunitné stopy ASS/SSA používajú libass pre autorské štýly a animácie. Ich rozloženie nasleduje skript, nie bežné ovládacie prvky vzhľadu. Chýbajúce písma môžu zmeniť výsledok. Ak sa natívne knižnice nedajú načítať, ako napríklad pri niektorých root inštaláciách, tieto stopy sa neuvádzajú.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">napr. skryť Shorts, preskočiť sponzorované segmenty, zastaviť automatické prehrávanie videí</string>
-  <string name="morphe_settings_assistant_offtopic_note">Náhlašom len nastavenia na prispôsobenie a modovanie aplikácie YouTube. Skúste niečo ako \"skryť Shorts\" alebo \"preskočiť sponzorované segmenty\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Nájdem len nastavenia na prispôsobenie a modovanie aplikácie YouTube. Skúste niečo ako \"skryť Shorts\" alebo \"preskočiť sponzorované segmenty\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Vzhľad</string>
   <string name="morphe_youtube_builtin_appearance_path">Nastavenia &gt; Všeobecné &gt; Vzhľad</string>
   <string name="morphe_youtube_builtin_appearance_does">Vyberie svetlú alebo tmavú tému, prípadne sa prispôsobí vášmu telefónu.</string>

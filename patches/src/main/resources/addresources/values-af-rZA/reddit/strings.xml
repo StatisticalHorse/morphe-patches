@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">My voorinstelling</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Stoor as My preset</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Verwyder My preset</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Gestoor as My preset</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">My preset verwyder</string>
   <string name="morphe_glass_navigation_bar_readability_title">Leesbaarheid</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Verlig die bladsy agter ligte matglas en verdonker dit agter donker glas, sodat ikone en etikette duidelik bly</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Breking</string>

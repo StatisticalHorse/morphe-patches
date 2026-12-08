@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"Ограничувања:
 • Полиците за Shorts сè уште може да прикажуваат број на прегледи
 • Не работи со автомобилски распоред"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Скриј го копчето \"Погледни го каналот\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Скриј го копчето \"Посети го каналот\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Скриј го копчето \"Посети ја заедницата\"</string>
   <string name="morphe_hide_web_search_results_title">Скриј резултати од пребарување на интернет</string>
   <string name="morphe_hide_web_search_results_summary">Ја крие секцијата „Резултат од интернет“ од резултатите од пребарувањето</string>
   <string name="morphe_hide_you_may_like_section_title">Скриј дел „Можеби ќе ти се допадне“</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">Невалидни прилагодени брзини на репродукција</string>
   <string name="morphe_custom_speed_menu_title">Мени за прилагодена брзина на репродукција</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Овозможи контроли за висина на аудиото</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Гласовите звучат високо или како верзи со забрзано темпо кога се забрзуваат</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Гласовите звучат високо или како чипмункови кога се забрзаат</string>
   <string name="morphe_playback_audio_time_stretching_title">Растегнување на аудио времето</string>
   <string name="morphe_playback_audio_time_stretching_summary">Овозможува независно поставување на брзината и високиот тон, што може да предизвика аудио артефакти</string>
   <string name="morphe_restore_old_speed_menu_title">Врати го старото мени за брзина на репродукција</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA заедничките траки ја користат libass за авторските стилови и анимации. Нивниот распоред го следи скриптoт наместо вообичаените контроли за изглед. Недостасувачките фонтови можат да го променат резултатот. Доколку нетивните библиотеки не можат да се вчитаат, како на некои рутирани инсталации, овие траки не се наведени.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">пр. сокриј Shorts, прескокни спонзорирани сегменти, запреј автоматично пуштање на видеа</string>
-  <string name="morphe_settings_assistant_offtopic_note">Наоѓам само поставки за прилагодување и модификација на апликацијата YouTube. Обиди се со нешто како \"сокриј Shorts\" или \"прескокни спонзорирани сегменти\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Наоѓам само поставки за прилагодување и модификување на апликацијата YouTube. Обидете се со нешто како \"скрии Shorts\" или \"прескокни спонзорирани сегменти\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Изглед</string>
   <string name="morphe_youtube_builtin_appearance_path">Подесувања &gt; Општо &gt; Изглед</string>
   <string name="morphe_youtube_builtin_appearance_does">Избира светла или темна тема, или ја следи вашата телефонска поставка.</string>

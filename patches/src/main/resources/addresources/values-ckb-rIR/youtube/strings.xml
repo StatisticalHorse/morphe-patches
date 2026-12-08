@@ -1246,6 +1246,15 @@ Discovery تەنها IDی ڤیدیۆکە دەنێرێت، نەک کوکییەک�
   <string name="morphe_hide_view_count_summary">"سنووردارییەکان:
 • ڕەفەکانی Shorts لەوانەیە هێشتا ژمارەی بینەران پیشان بدەن
 • لەگەڵ دیزاینی ئۆتۆمۆبیل کار ناکات"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">شاردنەوەی دوگمەی \'بینینی کەناڵەکە\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">شاردنەوەی دوگمەی \'سەردانی کەناڵەکە بکە\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">شاردنەوەی دوگمەی \'سەردانی کۆمەڵگە بکە\'</string>
   <string name="morphe_hide_web_search_results_title">ئەنجامی گەڕانی وێب بشارەوە</string>
   <string name="morphe_hide_web_search_results_summary">بەشی \'ئەنجامی وێب\' لە ئەنجامەکانی گەڕان دەشارێتەوە</string>
   <string name="morphe_hide_you_may_like_section_title">شاردنەوەی بەشی \'ڕەنگە حەزت لێ بێت\'</string>
@@ -2391,7 +2400,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">خێرایییەکانی لێدانی تایبەت نادروستن</string>
   <string name="morphe_custom_speed_menu_title">مێنیۆی خێرایی لێدانی تایبەت</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">چالاککردنی کۆنترۆڵەکانی تۆنی دەنگ</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">دەنگەکان بەرز دەبنەوە یان وەک وشکە تەناوەکانی دەبن کاتێک خێراییەکەی زیاد دەکرێت</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">دەنگەکان بەرز دەردەکەون یان وەک وەرهەڵەری chipmunks دەبن کاتێک خێراییەکەی زیاد دەکرێت</string>
   <string name="morphe_playback_audio_time_stretching_title">کێشانەوەی کاتی دەنگ</string>
   <string name="morphe_playback_audio_time_stretching_summary">ڕێگە دەدات خێرایی و تۆن بە سەربەخۆیی دابنرێن، ڕەنگە ببێتە هۆی دروستبوونی دەنگە ناڕاستەقینەکان</string>
   <string name="morphe_restore_old_speed_menu_title">گەڕاندنەوەی مێنیۆی کۆنی خێرایی لێدان</string>
@@ -2516,7 +2525,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">ڕێڕەوەکانی کۆمەڵگەی ASS/SSA کتێبخانەی libass بەکاردەهێنن بۆ شێواز و ئەنیمەیشنەکانی نووسراو. ڕێکخستنیان شوێن سکرێپتەکە دەگرێت نەک کۆنترۆڵە ئاساییەکانی دەرکەوتنی دەق. نەبوونی فۆنتەکان ڕەنگە ئەنجامەکەی بگۆڕێت. ئەگەر کتێبخانە ڕەسەنەکان نەتوانرا لۆد بکرێن، وەک لە هەندێک ئینستۆڵی ڕووت، ئەم ڕێڕەوانە لیست ناکرێن.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">بۆ نموونە: شاردنەوەی Shorts، تێپەڕاندنی بەشە سپۆنسەرکراوەکان، ڕاگرتنی لێدانی ئۆتۆماتیکی ڤیدیۆکان</string>
-  <string name="morphe_settings_assistant_offtopic_note">من تەنها ڕێکخستنەکان بۆ دەستکاری و مۆدکردنی ئەپڵیکەیشنی YouTube دەدۆزمەوە. شتێک تاقی بکەرەوە وەک \"شاردنەوەی Shorts\" یان \"تێپەڕاندنی بەشە سپۆنسەرکراوەکان\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">من تەنها ڕێکخستنەکان بۆ مۆد کردن و تایبەتمەندییەکانی ئەپی YouTube دەدۆزمەوە. تاقیکردنەوەی شتێک وەک \"شاردنەوەی Shorts\" یان \"پەڕاندنی بەشە سپۆنسەرکراوەکان\" بکە.</string>
   <string name="morphe_youtube_builtin_appearance_title">ڕووکار</string>
   <string name="morphe_youtube_builtin_appearance_path">ڕێکخستنەکان &gt; گشتی &gt; ڕووکەش</string>
   <string name="morphe_youtube_builtin_appearance_does">شێوازێکی ڕووناک یان تاریک هەڵدەبژێرێت، یان شوێن شێوازی مۆبایلەکەت دەگرێت.</string>

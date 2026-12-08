@@ -1246,6 +1246,15 @@ Nastavitve → Predvajanje (ali Samodejno predvajanje) → Samodejno predvajanje
   <string name="morphe_hide_view_count_summary">"Omejitve:
 • Police Shorts lahko še vedno prikazujejo število ogledov
 • Ne deluje z avtomobilskim razreditjem"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Skrij gumb \"Oglej kanal\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Skrij gumb \"Obišči kanal\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Skrij gumb \"Obišči skupnost\"</string>
   <string name="morphe_hide_web_search_results_title">Skrij rezultate spletnega iskanja</string>
   <string name="morphe_hide_web_search_results_summary">Skrije odsek \'Rezultat iz spleta\' v rezultatih iskanja</string>
   <string name="morphe_hide_you_may_like_section_title">Skrij razdelek \'Morda vam bo všeč\'</string>
@@ -2390,7 +2399,7 @@ Samodejno zaznavanje se ustavi v zasebnem načinu, ko identiteta računa ni na v
   <string name="morphe_custom_playback_speeds_parse_exception">Neveljavne prilagojene hitrosti predvajanja</string>
   <string name="morphe_custom_speed_menu_title">Meni za prilagojeno hitrost predvajanja</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Omogoči kontrole višine tona zvoka</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Glasovi zvenijo previsoko ali kot veverice, ko se predvajanje pospeši</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Glasovi zvenijo visoko ali kot vverovke, ko se predvajanje pospeši</string>
   <string name="morphe_playback_audio_time_stretching_title">Časovno razširjanje zvoka</string>
   <string name="morphe_playback_audio_time_stretching_summary">Omogoča neodvisno nastavitev hitrosti in višine tona, kar lahko povzroči artefakte zvoka</string>
   <string name="morphe_restore_old_speed_menu_title">Obnovi stari meni hitrosti predvajanja</string>
@@ -2515,7 +2524,7 @@ Tapnite tukaj, da odprete OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">Skupnostne podnice ASS/SSA uporabljajo libass za avtorske sloge in animacije. Njihov razpored sledi skripti namesto običajnih kontrol videza. Manjkajoče pisave lahko spremenijo rezultat. Če nativnih knjižnic ni mogoče naložiti, kot je primer v nekaterih root instalacijah, te podnice niso navedene.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">npr. skrij Shorts, preskoko sponzorirane segmente, ustavni samodejno predvajanje videoposnetkov</string>
-  <string name="morphe_settings_assistant_offtopic_note">Najdem le nastavitve za prilagajanje in modanje aplikacije YouTube. Preizkusi nekaj v slogu \"skrij Shorts\" ali \"preskoko sponzorirane segmente\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Najdem le nastavitve za prilagajanje in spreminjanje aplikacije YouTube. Poskusite z nekaj v približini \"skrij Shorts\" ali \"preskoku sponzorskih segmentov\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Izgled</string>
   <string name="morphe_youtube_builtin_appearance_path">Nastavitve &gt; Splošno &gt; Privid</string>
   <string name="morphe_youtube_builtin_appearance_does">Izbere svetlo ali temno temo ali sledi nastavitvam vašega telefona.</string>

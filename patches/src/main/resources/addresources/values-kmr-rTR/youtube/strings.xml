@@ -1246,6 +1246,15 @@ Settings → Playback (or Autoplay) → Autoplay next video"</string>
   <string name="morphe_hide_view_count_summary">"Sînorkirin:
 • Refên Shorts dibe ku hîn jî hejmarên temaşeyan nîşan bidin
 • Li ser layouta otomobîlê naxebite"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Bişkoja \'Kanalê bibîne\' veşêre</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Bişkoja \'Serdana kanalê bike\' veşêre</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Bişkoja \'Serdana Civakê bike\' veşêre</string>
   <string name="morphe_hide_web_search_results_title">Mijarên lêgerîna webê veşêrin</string>
   <string name="morphe_hide_web_search_results_summary">Beşa \'Result from the web\' ji encamên lêgerînê veşêre</string>
   <string name="morphe_hide_you_may_like_section_title">Beşa \'You may like\' veşêre</string>
@@ -2390,7 +2399,7 @@ Tomarkirina otomatîk di incognito de, gava nasnameya hesabê tune be, an gava h
   <string name="morphe_custom_playback_speeds_parse_exception">Lezên lêxistinê yên xwerêz nederbasdar in</string>
   <string name="morphe_custom_speed_menu_title">Menûya leza lêxistinê ya xwerêz</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Kontrolên tonê dengê çalak bike</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Dema ku zû dibin, dengên dengdanê bilind dibin an wek chipmunkan dibin</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Deng bi lezbûnî bilind dibin an jî wekî chipmunkan deng dikin</string>
   <string name="morphe_playback_audio_time_stretching_title">Dirêjkirina demê ya dengê</string>
   <string name="morphe_playback_audio_time_stretching_summary">Lez û ton bi serbixwe têne danîn, dibe ku pirsgirêkên dengî çêbibin</string>
   <string name="morphe_restore_old_speed_menu_title">Menûya leza kevn vegerîne</string>
@@ -2515,7 +2524,7 @@ Ji bo vekirina OpenRouter.ai vê bitikîne"</string>
   <string name="morphe_captions_about_community_ass_summary">Rêyên civakê yên ASS/SSA ji bo şêwaz û animateyên nivîsî libassê bikar tînin. Layouta wan li şûmê kontrolên asayî yên xuyandinê, li gorî skriptê ye. Fontên winda dibe ku encamê biguherînin. Ger librariyên xwerûyî nekarin bên barkirin, wekî di hin sazkirinên root de, ev rêyên civakê nayên listkirin.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">mînak: Shorts veşêre, beşên sponsorî bipêre, autoplaykirina vîdyoyan rawestîne</string>
-  <string name="morphe_settings_assistant_offtopic_note">Ez tenê mîhengên ji bo customization û modkirina app-a YouTube dîtin. Tişteyekî mîna \"Shorts veşêre\" an \"beşên sponsorî bipêre\" biceribe.</string>
+  <string name="morphe_settings_assistant_offtopic_note">Ez tenê mîhengên ji bo kişandina û modkirina appa YouTubeê dibînim. Tiştekî wekî \"hide Shorts\" an \"skip sponsored segments\" biceribîne.</string>
   <string name="morphe_youtube_builtin_appearance_title">Xuyanî</string>
   <string name="morphe_youtube_builtin_appearance_path">Mîheng &gt; Giştî &gt; Mezheb</string>
   <string name="morphe_youtube_builtin_appearance_does">Temeyeke ron an tarî dibêxe, an jî li gorî telefona we be.</string>

@@ -1247,6 +1247,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"القيود:
 • قد تظل أرفف Shorts تُظهر أعداد المشاهدات
 • لا تعمل مع تخطيط Automotive"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">إخفاء زر \"عرض القناة\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">إخفاء زر \"زيارة القناة\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">إخفاء زر \'زيارة المجتمع\'</string>
   <string name="morphe_hide_web_search_results_title">إخفاء نتائج بحث الويب</string>
   <string name="morphe_hide_web_search_results_summary">يخفي قسم \'النتائج من الويب\' من نتائج البحث</string>
   <string name="morphe_hide_you_may_like_section_title">إخفاء قسم \'قد يعجبك\'</string>

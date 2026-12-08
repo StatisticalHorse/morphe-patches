@@ -1246,6 +1246,15 @@ Android-ի հասանելիության կարգավորումները և հրա
   <string name="morphe_hide_view_count_summary">"Սահմանափակումներ.
 • Shorts-ի դարակները կարող են դեռ ցուցադրել դիտումների քանակը
 • Չի աշխատում ավտոմոբիլային դասավորության հետ"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Թաքցնել \"Տեսնել ալիքը\" կոճակը</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Թաքցնել \"Այցելել ալիք\" կոճակը</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Թաքցնել \"Այցելել համայնք\" կոճակը</string>
   <string name="morphe_hide_web_search_results_title">Թաքցնել վեբ որոնման արդյունքները</string>
   <string name="morphe_hide_web_search_results_summary">Թաքցնում է «Արդյունքներ վեբից» բաժինը որոնման արդյունքներից</string>
   <string name="morphe_hide_you_may_like_section_title">Թաքցնել \"Ձեզ գուցե դուր գա\" բաժինը</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">Վերարտադրման անհատական արագությունների անվավեր արժեքներ</string>
   <string name="morphe_custom_speed_menu_title">Վերարտադրման արագության անհատականացված մենյու</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Միացնել ձայնի տոնայնության կառավարումը</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Արագացնելիս ձայները հնչում են բարձր տոնով կամ ինչ-որ չիփմունկների նման</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Ձայները հնչում են բարձր կամ ինչպես սկրատերներ արագացնելիս</string>
   <string name="morphe_playback_audio_time_stretching_title">Ձայնի ժամանակային ձգում</string>
   <string name="morphe_playback_audio_time_stretching_summary">Թույլ է տալիս առանձնահատուկ սահմանել արագությունը և տոնայնությունը, ինչը կարող է առաջացնել ձայնային արտեֆակտներ</string>
   <string name="morphe_restore_old_speed_menu_title">Վերականգնել վերարտադրման արագության հին մենյուն</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA համայնքային թրեկները օգտագործում են libass-ը հեղինակային ոճերի և անիմացիաների համար: Դրանց դասավորությունը հետևում է սկրիպտին, այլ ոչ թե արտաքին սովորական կառավարման միջոցներին: Բացակայող տառատեսակները կարող են փոխել արդյունքը: Եթե տեղական գրադարանները հնարավոր չէ բեռնել, օրինակ՝ որոշ root տեղադրումների դեպքում, այս թրեկները չեն ցուցադրվի:</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">օր.՝ թաքցնել Shorts-երը, բաց թողնել հովարիչ հատվածները, կանգնեցնել տեսանյութերի ավտոմատ միացումը</string>
-  <string name="morphe_settings_assistant_offtopic_note">Ես գտնում եմ միայն կարգավորումներ YouTube հավելվածը հարմարեցնելու և մոդիֆիկացնելու համար: Փորձեք օրինակ՝ \"թաքցնել Shorts-երը\" կամ \"բաց թողնել հովարիչ հատվածները\":</string>
+  <string name="morphe_settings_assistant_offtopic_note">Ես գտնում եմ միայն YouTube հավելվածը հարմարեցնելու և մոդիֆիկացնելու կարգավորումներ։ Փորձեք օրինակ՝ \"թաքցնել Shorts-երը\" կամ \"բաց թողնել հովարտային հատվածները\"։</string>
   <string name="morphe_youtube_builtin_appearance_title">Արտաքին տեսք</string>
   <string name="morphe_youtube_builtin_appearance_path">Կարգավորումներ &gt; Ընդհանուր &gt; Արտաքին տեսք</string>
   <string name="morphe_youtube_builtin_appearance_does">Ընտրում է բաց կամ մուգ թեմա, կամ հետևում է ձեր հեռախոսին:</string>

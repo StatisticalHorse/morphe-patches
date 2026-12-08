@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Min forudindstilling</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Gem som Min forudindstilling</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Fjern Min forudindstilling</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Gemt som Min forudindstilling</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Min forudindstilling er fjernet</string>
   <string name="morphe_glass_navigation_bar_readability_title">Læsbarhed</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Lysner siden bag lyst frostet glas og gør den mørkere bag mørkt glas, så ikoner og etiketter forbliver tydelige</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Refraktion</string>

@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Իմ նախադրույքը</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Պահպանել որպես Իմ նախադրույք</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Հեռացնել Իմ նախադրույքը</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Պահպանված է որպես Իմ նախադրույք</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Իմ նախադրույքը հեռացված է</string>
   <string name="morphe_glass_navigation_bar_readability_title">Կարդացելիություն</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Լուսավորում է էջը բաց մատset ապակու հետևում և մգնում այն մուգ ապակու հետևում, որպեսզի պատկերակները և պիտակները մնան հստակ</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Հրկնում</string>

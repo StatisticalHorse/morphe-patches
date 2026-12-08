@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Aking preset</string>
+  <string name="morphe_glass_navigation_bar_preset_save">I-save bilang Aking preset</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Alisin ang Aking preset</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Na-save bilang Aking preset</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Naalis ang Aking preset</string>
   <string name="morphe_glass_navigation_bar_readability_title">Pagkabasa</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Pinapaliwanag ang pahina sa likod ng light Frosted glass at pinapadilim ito sa likod ng dark glass, para manatiling malinaw ang mga icon at label</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Refraksyon</string>

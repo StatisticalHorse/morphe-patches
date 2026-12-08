@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Το προεπιλεγμένο μου</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Αποθήκευση ως Το προεπιλεγμένο μου</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Αφαίρεση προεπιλεγμένου μου</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Αποθηκεύτηκε ως Το προεπιλεγμένο μου</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Το προεπιλεγμένο μου αφαιρέθηκε</string>
   <string name="morphe_glass_navigation_bar_readability_title">Αναγνωσιμότητα</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Φωτίζει τη σελίδα πίσω από το ανοιχτό ματ γυαλί και τη σκοτεινεύει πίσω από το σκούρο γυαλί, ώστε τα εικονίδια και οι ετικέτες να παραμένουν καθαρές</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Διάθλαση</string>

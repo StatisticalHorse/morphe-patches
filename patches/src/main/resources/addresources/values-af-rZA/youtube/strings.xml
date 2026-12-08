@@ -1246,6 +1246,15 @@ Instellings → Afspeel (of outoplay) → Speel volgende video outomaties"</stri
   <string name="morphe_hide_view_count_summary">"Beperkings:
 • Shorts-plankies kan steeds kyktellings wys
 • Werk nie met outomobiel-uitleg nie"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Verberg \'Kyk kanaal\'-knoppie</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Verberg \'Besoek kanaal\'-knoppie</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Verberg \'Besoek Gemeenskap\'-knoppie</string>
   <string name="morphe_hide_web_search_results_title">Verberg websoekresultate</string>
   <string name="morphe_hide_web_search_results_summary">Verberg die \'Resultaat van die web\' gedeelte van soekresultate</string>
   <string name="morphe_hide_you_may_like_section_title">Versteek \'Jy hou dalk van\'-afdeling</string>
@@ -2515,7 +2524,7 @@ Tik hier om OpenRouter.ai oop te maak"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA-gemeenskapsnande gebruik libass vir outeursstyle en animasies. Hul uitleg volg die skrip eerder as normale voorkomsbeheermaatreëls. Ontbrekende lettertipes kan die resultaat verander. Indien die inheemse biblioteke nie gelaai kan word nie, soos by sommige root-installasies, word hierdie nande nie gelys nie.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">bv. steek Shorts weg, slaan geborgde segmente oor, stop video\'s om outomaties te speel</string>
-  <string name="morphe_settings_assistant_offtopic_note">Ek vind slegs instellings om die YouTube-toepassing te pas en te modifiseer. Probeer iets soos \"steek Shorts\" of \"spring geborgde segmente oor\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Ek vind slegs instellings om die YouTube-toepassing te pas en te modifiseer. Probeer iets soos \"steek Shorts weg\" of \"slaan geborgde segmente oor\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Voorkoms</string>
   <string name="morphe_youtube_builtin_appearance_path">Instellings &gt; Algemeen &gt; Voorkoms</string>
   <string name="morphe_youtube_builtin_appearance_does">Kies \'n ligte of donker tema, of volg jou foon.</string>

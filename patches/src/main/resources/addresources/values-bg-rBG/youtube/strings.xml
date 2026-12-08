@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"Ограничения:
 • Рафтовете със Shorts все още могат да показват броя прегледи
 • Не работи с автомобилен интерфейс"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Скриване на бутона „Преглед на канала“</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Скриване на бутона „Посещение на канала“</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Скриване на бутона „Посещение на Общността“</string>
   <string name="morphe_hide_web_search_results_title">Резултати от търсене в мрежата</string>
   <string name="morphe_hide_web_search_results_summary">Скрива секцията \"Резултат от мрежата\" от резултатите от търсенето</string>
   <string name="morphe_hide_you_may_like_section_title">Скриване на раздела \'Може да се интересувате\'</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">Общностните трактове ASS/SSA използват libass за авторски стилове и анимации. Техният макет следва скрипта, а не стандартните контроли за външен вид. Липсващите шрифтове могат да променят резултата. Ако native библиотеките не могат да бъдат заредени, както при някои инсталации с root достъп, тези трактове не се изброяват.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">напр. скриване на Shorts, прескачане на спонсорирани сегменти, спиране на автоматичното възпроизвеждане на видеоклипове</string>
-  <string name="morphe_settings_assistant_offtopic_note">Намирам само настройки за персонализиране и модифициране на приложението YouTube. Опитайте нещо като \"скриване на Shorts\" или \"прескачане на спонсорирани сегменти\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Намирам само настройки за персонализиране и модификация на приложението YouTube. Опитайте нещо като \"скрий Shorts\" или \"прескочи спонсорирани сегменти\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Външен вид</string>
   <string name="morphe_youtube_builtin_appearance_path">Настройки &gt; Общи &gt; Външен вид</string>
   <string name="morphe_youtube_builtin_appearance_does">Избира светла или тъмна тема или следва настройките на телефона ви.</string>

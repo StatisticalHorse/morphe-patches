@@ -1246,6 +1246,15 @@ Configuración → Reprodución (ou Reprodución automática) → Reprodución a
   <string name="morphe_hide_view_count_summary">"Limitacións:
 • As estanterías de Shorts poden seguir amosando o reconto de visualizacións
 • Non funciona co deseño para automóbiles"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Agochar o botón «Ver canal»</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Agochar o botón «Visitar canal»</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Agochar o botón «Visitar comunidade»</string>
   <string name="morphe_hide_web_search_results_title">Ocultar resultados da busca web</string>
   <string name="morphe_hide_web_search_results_summary">Agocha a sección «Resultado da web» dos resultados de busca</string>
   <string name="morphe_hide_you_may_like_section_title">Agochar a sección «Pode que che guste»</string>

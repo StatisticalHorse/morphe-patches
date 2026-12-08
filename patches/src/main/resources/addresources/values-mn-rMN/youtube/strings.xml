@@ -1246,6 +1246,15 @@ Discovery нь YouTube-ийн cookie эсвэл бүртгэлийн мэдээ�
   <string name="morphe_hide_view_count_summary">"Хязгаарлалт:
 • Shorts талбарт үзэлтийн тоо харагдаж магадгүй
 • Автомашины загвартай ажиллахгүй"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\'Сувгийг үзэх\' товчийг нуух</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\'Суваг руу очих\' товчийг нуух</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">\'Нигмэгийг үзэх\' товчийг нуух</string>
   <string name="morphe_hide_web_search_results_title">Веб хайлтын үр дүнг нуух</string>
   <string name="morphe_hide_web_search_results_summary">Хайлтын үр дүнгээс \'Вэбээс гарсан үр дүн\' хэсгийг нуух</string>
   <string name="morphe_hide_you_may_like_section_title">\'Танд таалагдаж магадгүй\' хэсгийг нуух</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">Тоглолтын хурдны тусгай тохиргоо буруу байна</string>
   <string name="morphe_custom_speed_menu_title">Тоглолтын хурдны тусгай цэс</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Аудио өнгийн хяналтыг идэвхжүүлэх</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Хурд нэмэхэд дуу хоолой нь хэт өндөр эсвэл хөрсөнд төстэй сонсогдож байна</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Хурдыг ихэсгэхэд дуу хоолой өндөр эсвэл хөрсөрсөн мэт сонсогдож байна</string>
   <string name="morphe_playback_audio_time_stretching_title">Аудио хугацааг сунгах</string>
   <string name="morphe_playback_audio_time_stretching_summary">Хурд болон өнгийг тус тусад нь тохируулах боломжийг олгоно, энэ нь аудио дохио алдаа үүсгэж болзошгүй</string>
   <string name="morphe_restore_old_speed_menu_title">Тоглолтын хурдны хуучин цэсийг сэргээх</string>
@@ -2515,7 +2524,7 @@ OpenRouter.ai сайтыг нээхээр энд дарна уу"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA хамт олны трекүүд нь зохиогчийн загвар болон хөдөлгөөнд libass-ийг ашигладаг. Тэдгээрийн бүтэц нь ердийн харагдах байдлын тохиргооноос илүүтэйгээр скриптийг дагадаг. Фонт дутуу байвал үр дүн нь өөрчлөгдөж болно. Хэрэв зарим root суулгалт шиг үндсэн сангуудыг ачаалах боломжгүй бол эдгээр трекүүд жагсаалтад гарахгүй.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">жишээ нь Shorts-ыг нуух, ивээн тэтгэгчийн хэсгийг алгасах, видео автоматаар тоглуулалтыг зогсоох</string>
-  <string name="morphe_settings_assistant_offtopic_note">Би зөвхөн YouTube аппликейшнийг тохируулах болон өөрчлөх тохиргоонуудыг олж байна. \"Shorts-ыг нуух\" эсвэл \"ивээн тэтгэгчийн хэсгийг алгасах\" гэх мэт зүйлийг туршаад үзээрэй.</string>
+  <string name="morphe_settings_assistant_offtopic_note">Би зөвхөн YouTube аппликейшнийг тохируулах болон өөрчлөх тохиргоонуудыг олж чадаж байна. \"Shorts-ыг нуух\" эсвэл \"ивээнжлэгч хэсгүүдийг алгасах\" гэх мэт зүйлсийг туршаад үзээрэй.</string>
   <string name="morphe_youtube_builtin_appearance_title">Гадаад төрх</string>
   <string name="morphe_youtube_builtin_appearance_path">Тохиргоо &gt; Ерөнхий &gt; Гадаад төрх</string>
   <string name="morphe_youtube_builtin_appearance_does">Цайвар эсвэл бараан өвийг сонгох, эсвэл утсандаа тохируулах боломжтой.</string>

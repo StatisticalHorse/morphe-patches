@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">我的预设</string>
+  <string name="morphe_glass_navigation_bar_preset_save">保存为我的预设</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">删除我的预设</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">已保存为我的预设</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">我的预设已删除</string>
   <string name="morphe_glass_navigation_bar_readability_title">可读性</string>
   <string name="morphe_glass_navigation_bar_readability_summary">在浅色磨砂玻璃背后调亮页面，在深色玻璃背后调暗页面，以确保图标和标签清晰可见</string>
   <string name="morphe_glass_navigation_bar_refraction_title">折射</string>

@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">پیش‌تنظیم من</string>
+  <string name="morphe_glass_navigation_bar_preset_save">ذخیره به عنوان پیش‌تنظیم من</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">حذف پیش‌تنظیم من</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">به عنوان پیش‌تنظیم من ذخیره شد</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">پیش‌تنظیم من حذف شد</string>
   <string name="morphe_glass_navigation_bar_readability_title">خوانایی</string>
   <string name="morphe_glass_navigation_bar_readability_summary">صفحه پشت شیشه مات روشن را روشن‌تر و پشت شیشه تیره را تیره‌تر می‌کند تا آیکون‌ها و برچسب‌ها واضح باقی بمانند</string>
   <string name="morphe_glass_navigation_bar_refraction_title">شکست نور</string>

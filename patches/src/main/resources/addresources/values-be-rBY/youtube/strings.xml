@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"Абмежаванні:
 • На паліцах Shorts усё якое могуць быць паказаны колькасці праглядаў
 • Не працуе з аўтамабільным інтэрфейсам"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Схаваць кнопку «Праглядзіць канал»</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Схаваць кнопку «Перайсці на канал»</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Схаваць кнопку «Перайсці ў Супольнасць»</string>
   <string name="morphe_hide_web_search_results_title">Схаваць вынікі пошуку ў вебе</string>
   <string name="morphe_hide_web_search_results_summary">Схаваць раздзел \"Вынікі з інтэрнэту\" з вынікаў пошуку</string>
   <string name="morphe_hide_you_may_like_section_title">Схаваць раздзел \"Вам можа спадабацца\"</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">Няправільныя карыстальніцкія хуткасці прайгравання</string>
   <string name="morphe_custom_speed_menu_title">Меню карыстальніцкай хуткасці прайгравання</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Уключаць кіраванне вышынёй гуку</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Галасы гучаць занадта высока або як у бурундукоў пры паскарэнні</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Пры паскарэнні галасы гучаць высока або як у бурундукаў</string>
   <string name="morphe_playback_audio_time_stretching_title">Часавое расцягненне аўдыё</string>
   <string name="morphe_playback_audio_time_stretching_summary">Дазваляе незалежна ўсталёўваць хуткасць і вышыню, што можа выклікаць артэфакты гуку</string>
   <string name="morphe_restore_old_speed_menu_title">Аднавіць старое меню хуткасці прайгравання</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">Субцітры cộngmunity-трасаў ASS/SSA выкарыстоўваюць libass для аўтарскіх стыляў і анімацый. Іх размяшчаванне залежыць ад скрыпта, а не ад звычайных наладак знешнего вигляду. Адсутнасць шырынь можа змяніць вынік. Калі родныя бібліятэкі не могуць быць загружаны, як гэта бывае пры некаторых усталёўках root-праў, гэтыя трасы не паказваюцца.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">напр. схаваць Shorts, прапускаць спонсараваныя сегменты, спыніць аўтазапуск відэа</string>
-  <string name="morphe_settings_assistant_offtopic_note">Я знаходжу толькі налады для налады і мадыфікацыі праграмы YouTube. Паспрабуйце што-небудзь накшталт \"схаваць Shorts\" або \"прапускаць спонсараваныя сегменты\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Я знаходжу толькі налады для налады і мадыфікацыі праграмы YouTube. Паспрабуйце што-небудзь накліку \"схаваць Shorts\" або \"прапусціць спонсараваныя сегменты\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Выгляд</string>
   <string name="morphe_youtube_builtin_appearance_path">Налады &gt; Агульныя &gt; Внешні вид</string>
   <string name="morphe_youtube_builtin_appearance_does">Выбірае светлую або цёмную тэму альбо слідуе настройкам вашага тэлефона.</string>

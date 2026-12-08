@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"ገደቦች፦
 • የ Shorts መደርደሪያዎች አሁንም የዕይታ ብዛትን ሊያሳዩ ይችላሉ
 • ከአውቶሞቲቭ አቀማመጥ ጋር አይሰራም"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\'ቻናሉን ይመልከቱ\' የሚለውን ቁልፍ ደብቅ</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\'ቻናሉን ይጎብኙ\' የሚለውን ቁልፍ ደብቅ</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">\'ማህበረሰቡን ይጎብኙ\' የሚለውን ቁልፍ ደብቅ</string>
   <string name="morphe_hide_web_search_results_title">የድረ-ገጽ ፍለጋ ውጤቶችን ደብቅ</string>
   <string name="morphe_hide_web_search_results_summary">\'ከዌብ የተገኘ ውጤት\' የሚለውን ክፍል ከፍለጋ ውጤቶች ውስጥ ይደብቃል</string>
   <string name="morphe_hide_you_may_like_section_title">\'ሊወዱ ይችላሉ\' የሚለውን ክፍል ደብቅ</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">የተሳሳቱ ብጁ የማጫወቻ ፍጥነቶች</string>
   <string name="morphe_custom_speed_menu_title">ብጁ የቪዲዮ ማጫወቻ ፍጥነት ሜኑ</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">የድምፅ ፒች መቆጣጠሪያዎችን አብራ</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">ቪዲዮዎች ሲፋጥኑ ድምጾቹ በጣም ከፍተኛ ይሆናሉ ወይም እንደ ቺፕመንክስ ይሰማሉ</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">የድምጾች ፍጥነት ሲጨምር ድምጾቹ በጣም ከፍተኛ ይሆናሉ ወይም እንደ ቺፕመንክስ ይሰማሉ</string>
   <string name="morphe_playback_audio_time_stretching_title">የኦዲዮ ጊዜ መዘርጋት</string>
   <string name="morphe_playback_audio_time_stretching_summary">ፍጥነትን እና ፒችን ለብቻቸው ለማስተካከል ያስችላል፣ ይህም የኦዲዮ ጥራት መዛባትን ሊያስከትል ይችላል</string>
   <string name="morphe_restore_old_speed_menu_title">የድሮውን የማጫወቻ ፍጥነት ሜኑ መልስ</string>
@@ -2515,7 +2524,7 @@ OpenRouter.aiን ለመክፈት እዚህ ይጫኑ"</string>
   <string name="morphe_captions_about_community_ass_summary">የASS/SSA ማህበረሰብ ትራኮች ለተዘጋጁ ስታይሎች እና አኒሜሽኖች libassን ይጠቀማሉ። አቀማመጣቸው ከመደበኛ ገጽታ መቆጣጠሪያዎች ይልቅ ስክሪፕቱን ይከተላል። የጎደሉ ፎንቶች ውጤቱን ሊለውጡ ይችላሉ። እንደ አንዳንድ የሩት ጭነቶች ያሉ የነቲቭ ላይብረሪዎች መጫን ካልቻሉ፣ እነዚህ ትራኮች ዝርዝር ውስጥ አይካተቱም።</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">ለምሳሌ Shorts ደብቅ፣ ስፖንሰር የተደረጉ ክፍሎችን ዝለል፣ ቪዲዮዎች በራሳቸው እንዳይጀምሩ አቁም</string>
-  <string name="morphe_settings_assistant_offtopic_note">የ YouTube መተግበሪያን ለማበጀት እና ለማሻሻል የሚያስችሉ ቅንብሮችን ብቻ ነው የማገኘው። \"Shorts ደብቅ\" ወይም \"ስፖንሰር የተደረጉ ክፍሎችን ዝለል\" የሚሉትን ይሞክሩ።</string>
+  <string name="morphe_settings_assistant_offtopic_note">የYouTube መተግበሪያን ለማበልጸግ እና ለማስተካከል የሚያስችሉ ቅንብሮችን ብቻ ነው የማገኘው። እንደ \"Shorts ደብቅ\" ወይም \"የስፖንሰር የተደረጉ ክፍሎችን ዝለል\" ያሉትን ይሞክሩ።</string>
   <string name="morphe_youtube_builtin_appearance_title">ገጽታ</string>
   <string name="morphe_youtube_builtin_appearance_path">ቅንብሮች &gt; አጠቃላይ &gt; ገጽታ</string>
   <string name="morphe_youtube_builtin_appearance_does">ቀለል ያለ ወይም ጥቁር ጭብጥ ይመርጣል፣ ወይም ስልክዎን ይከተላል።</string>

@@ -1246,6 +1246,15 @@ Stillingar → Spilun (eða Sjálfvirk spilun) → Sjálfvirk spilun næsta mynd
   <string name="morphe_hide_view_count_summary">"Takmarkanir:
 • Shorts-hillur geta enn sýnt fjölda áhorfa
 • Virkar ekki með bílaútliti"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Fela hnappinn \'Skoða rás\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Fela hnappinn \'Hætta við rás\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Fela hnappinn \'Hætta við samfélag\'</string>
   <string name="morphe_hide_web_search_results_title">Fela niðurstöður vefleitar</string>
   <string name="morphe_hide_web_search_results_summary">Felur hlutann \'Niðurstöður af vefnum\' í leitarniðurstöðum</string>
   <string name="morphe_hide_you_may_like_section_title">Fela hlutann „Þér gæti líkað“</string>
@@ -2390,7 +2399,7 @@ Sjálfvirk skráning stöðvast í huliðsham, þegar auðkenni reiknings er ekk
   <string name="morphe_custom_playback_speeds_parse_exception">Ógildur sérsniðinn spilunarhraði</string>
   <string name="morphe_custom_speed_menu_title">Sérsniðin hraðavalmynd</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Virkja stjórn á tónhæð hljóðs</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Röddum hljómar hár tónn eða eins og íkorn þegar hraðgað er</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Raddirnar hljóma háttónaðar eða eins og agurndýr þegar hraðinn eykst</string>
   <string name="morphe_playback_audio_time_stretching_title">Tímateygja hljóðs</string>
   <string name="morphe_playback_audio_time_stretching_summary">Leyfir að stilla hraða og tónhæð óháð hvoru öðru, getur valdið hljóðgöllum</string>
   <string name="morphe_restore_old_speed_menu_title">Endurheimta gamla hraðavalmynd</string>
@@ -2515,7 +2524,7 @@ Til að halda áfram að nota þýðingar skaltu skipta yfir í annan þýðinga
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA samfélagsspor nota libass fyrir hönnuð stíla og hreyfingar. Uppsetning þeirra fylgir handritinu frekar en venjulegum stýringum á útliti. Vantar letur efnir gæti breytt niðurstöðunni. Ef ekki er hægt að hlaða innbyggðum bókkerfum, eins og á sumum root uppsetningum, eru þessi spor ekki sýnd.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">t.d. fela Shorts, sleppa spónsoraðum hluta, stöðva sjálfvirk uppspilun myndbanda</string>
-  <string name="morphe_settings_assistant_offtopic_note">Ég finn aðeins stillingar til að sérsniða og breyta YouTube appinu. Prófðu eitthvað eins og \"fela Shorts\" eða \"sleppa spónsoraðum hluta\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Ég finn aðeins stillingar til að sérsniða og breyta YouTube appinu. Prófaðu eitthvað eins og \"fela Shorts\" eða \"hoppa yfir spónsaða hluta\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Útlit</string>
   <string name="morphe_youtube_builtin_appearance_path">Stillingar &gt; Almennt &gt; Útlitsstillingar</string>
   <string name="morphe_youtube_builtin_appearance_does">Velkur ljósa eða dökkan þema, eða fylgir stillingum símans.</string>

@@ -259,19 +259,19 @@ Fillteán easpórtála: %s"</string>
   <string name="morphe_mark_as_watched_done">Marcáilte mar fhéicthe</string>
   <string name="morphe_mark_as_watched_failed">Níorbh fhéidir marcáil mar fheicthe</string>
   <!-- interaction.videobookmarks.videoBookmarksPatch -->
-  <string name="morphe_video_bookmarks_button_title">Taispeáin an cnaipe leabharmhairc</string>
-  <string name="morphe_video_bookmarks_button_summary">Tapáil chun am current an físeáin a leabharmharcáil, tapáil agus coinlligh chun leabharmhairc na físeáin a thaispeáint</string>
-  <string name="morphe_video_bookmarks_library_button_title">Taispeáin an cnaipe Gach leabharmharc</string>
-  <string name="morphe_video_bookmarks_library_button_summary">Tapáil chun leabharmhairc gach físeáin a thaispeáint</string>
+  <string name="morphe_video_bookmarks_button_title">Taispeáin an cnaipe leabharmharcála</string>
+  <string name="morphe_video_bookmarks_button_summary">Beartaigh chun an t-am reatha sa físeán a mharcáil; beartaigh agus coinnigh brúite chun na marcanna sa físeán a thaispeáint.</string>
+  <string name="morphe_video_bookmarks_library_button_title">Cnaipe chun gach leabharmharc a thaispeáint</string>
+  <string name="morphe_video_bookmarks_library_button_summary">Beartaigh chun leabharmharcanna na bhfíseán go léir a thaispeáint</string>
   <string name="morphe_video_bookmarks_library_title">Gach leabharmharc</string>
-  <string name="morphe_video_bookmarks_library_summary">Taispeáin, athainmnigh agus scrios leabharmhairc gach físeáin</string>
-  <string name="morphe_video_bookmarks_title">Leabharmhairc</string>
-  <string name="morphe_video_bookmarks_search_hint">Cuardaigh físeáin agus leabharmhairc</string>
-  <string name="morphe_video_bookmarks_empty">Níl aon chomhartha leabhar agat go henüz. Tapáil ar an gcnaipe Comhartha Leabhair sa seinnteoir físeáin chun an t-am reatha a chomharthaí</string>
-  <string name="morphe_video_bookmarks_no_results">Níor aimsíodh aon chomhartha leabhair</string>
-  <string name="morphe_video_bookmarks_added">Comharthaíodh %s</string>
-  <string name="morphe_video_bookmarks_already_added">Tá comhartha leabhair ann cheana féin ag %s</string>
-  <string name="morphe_video_bookmarks_label_hint">Ainm comhartha leabhair</string>
+  <string name="morphe_video_bookmarks_library_summary">Taispeáin, athainmnigh agus scrios leabharmharcanna na bhfíseán go léir</string>
+  <string name="morphe_video_bookmarks_title">Leabharmharcanna</string>
+  <string name="morphe_video_bookmarks_search_hint">Cuardaigh físeáin agus leabharmharcanna</string>
+  <string name="morphe_video_bookmarks_empty">Níl aon leabharmharcanna ann go fóill. Beartaigh an cnaipe Leabharmhairc sa seinnteoir físe chun an t-am reatha a chur i leabharmharc.</string>
+  <string name="morphe_video_bookmarks_no_results">Níor aimsíodh aon leabharmharcanna</string>
+  <string name="morphe_video_bookmarks_added">%s curtha i leabharmharcanna</string>
+  <string name="morphe_video_bookmarks_already_added">Marcáilte cheana féin ag %s</string>
+  <string name="morphe_video_bookmarks_label_hint">Ainm an leabharmharc</string>
   <string name="morphe_video_bookmarks_delete">Scrios</string>
   <!-- interaction.nativeplaylistqueue.nativePlaylistQueuePatch -->
   <string name="morphe_native_playlist_queue_clear">Glan an scuaine</string>
@@ -1246,6 +1246,15 @@ Socruithe → Athsheinm (nó Uathsheinm) → Uathsheinm an chéad fhíseán eile
   <string name="morphe_hide_view_count_summary">"Teorainneacha:
 • D’fhéadfadh líon na radharcanna a bheith le feiceáil fós ar sheilfeanna Shorts
 • Ní oibríonn sé le leagan amach feithicle"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Folaigh an cnaip \'Amharc cainéal\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Folaigh an cnaip \'Tabhair cuairt ar an gcainéal\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Folaigh cnaipe \"Tabhair cuairt ar an gComhphobal\"</string>
   <string name="morphe_hide_web_search_results_title">Folaigh torthaí cuardaigh gréasáin</string>
   <string name="morphe_hide_web_search_results_summary">Folaíonn sé an chuid \'Toradh ón ngréasán\' ó thorthaí cuardaigh</string>
   <string name="morphe_hide_you_may_like_section_title">Folaigh an rannán B’fhéidir go mbeadh suim agat ann</string>

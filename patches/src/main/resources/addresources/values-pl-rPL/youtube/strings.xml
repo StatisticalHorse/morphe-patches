@@ -260,17 +260,17 @@ Folder eksportu: %s"</string>
   <string name="morphe_mark_as_watched_failed">Nie udało się oznaczyć jako obejrzane</string>
   <!-- interaction.videobookmarks.videoBookmarksPatch -->
   <string name="morphe_video_bookmarks_button_title">Pokaż przycisk Zakładka</string>
-  <string name="morphe_video_bookmarks_button_summary">Stuknij, aby dodać zakładkę do bieżącego czasu wideo, przytrzymaj, aby wyświetlić zakładki wideo</string>
-  <string name="morphe_video_bookmarks_library_button_title">Pokaż przycisk Wszystkie zakładki</string>
-  <string name="morphe_video_bookmarks_library_button_summary">Stuknij, aby wyświetlić zakładki wszystkich filmów</string>
+  <string name="morphe_video_bookmarks_button_summary">Dotknij, aby dodać zakładkę w bieżącym momencie filmu. Przytrzymaj, aby wyświetlić zakładki filmu</string>
+  <string name="morphe_video_bookmarks_library_button_title">Pokaż przycisk \"Wszystkie zakładki\"</string>
+  <string name="morphe_video_bookmarks_library_button_summary">Dotknij, aby wyświetlić zakładki wszystkich filmów</string>
   <string name="morphe_video_bookmarks_library_title">Wszystkie zakładki</string>
   <string name="morphe_video_bookmarks_library_summary">Wyświetlaj, zmieniaj nazwy i usuwaj zakładki wszystkich filmów</string>
   <string name="morphe_video_bookmarks_title">Zakładki</string>
   <string name="morphe_video_bookmarks_search_hint">Szukaj filmów i zakładek</string>
-  <string name="morphe_video_bookmarks_empty">Brak zakładek. Dotknij przycisku Zakładka w odtwarzaczu wideo, aby zapisać aktualny czas</string>
+  <string name="morphe_video_bookmarks_empty">Brak zakładek. Dotknij przycisku Zakładka w odtwarzaczu filmu, aby zapisać bieżący moment</string>
   <string name="morphe_video_bookmarks_no_results">Nie znaleziono zakładek</string>
   <string name="morphe_video_bookmarks_added">Zapisano zakładkę %s</string>
-  <string name="morphe_video_bookmarks_already_added">Istnieje już zakładka w %s</string>
+  <string name="morphe_video_bookmarks_already_added">Zakładka już istnieje w %s</string>
   <string name="morphe_video_bookmarks_label_hint">Nazwa zakładki</string>
   <string name="morphe_video_bookmarks_delete">Usuń</string>
   <!-- interaction.nativeplaylistqueue.nativePlaylistQueuePatch -->
@@ -1245,6 +1245,15 @@ To ustawienie działa tylko wtedy, gdy autoodtwarzanie jest wyłączone. Możesz
   <string name="morphe_hide_view_count_summary">"Ograniczenia:
 • Sekcje Shorts mogą nadal pokazywać liczbę wyświetleń
 • Nie działa z interfejsem samochodowym"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Ukryj przycisk \"Wyświetl kanał\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Ukryj przycisk \"Odwiedź kanał\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Ukryj przycisk \"Odwiedź społeczność\"</string>
   <string name="morphe_hide_web_search_results_title">Ukryj wyniki wyszukiwania z sieci</string>
   <string name="morphe_hide_web_search_results_summary">Ukrywa sekcję \"Wyniki z sieci\" w wynikach wyszukiwania</string>
   <string name="morphe_hide_you_may_like_section_title">Ukryj sekcję \"Może Cię zainteresować\"</string>

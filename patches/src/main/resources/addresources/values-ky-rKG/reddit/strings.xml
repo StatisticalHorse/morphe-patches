@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Менин алдын ала орнотулган жөндөөлөрүм</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Менин алдын ала орнотулган жөндөөлөрүм катары сактоо</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Менин алдын ала орнотулган жөндөөлөрүмдү алып салуу</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Менин алдын ала орнотулган жөндөөлөрүм катары сакталды</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Менин алдын ала орнотулган жөндөөлөрүм алынды</string>
   <string name="morphe_glass_navigation_bar_readability_title">Окулүүчүлүгү</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Ачык түстөгү бүлөңөланган айнектин артындагы баракты ачык, ал эми караңгы айнектин артындагысын караңгы кылат, ошондо иконкалар жана жазуулар так көрүнөт</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Рефракция</string>

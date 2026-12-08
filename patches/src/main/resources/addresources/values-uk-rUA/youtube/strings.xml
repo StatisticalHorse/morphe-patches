@@ -270,7 +270,7 @@ Second \"item\" text"</string>
   <string name="morphe_video_bookmarks_empty">Поки що немає закладок. Натисніть кнопку \"Закладка\" у відеоплеєрі, щоб додати поточний час у закладки</string>
   <string name="morphe_video_bookmarks_no_results">Закладок не знайдено</string>
   <string name="morphe_video_bookmarks_added">Додано в закладки: %s</string>
-  <string name="morphe_video_bookmarks_already_added">Вже є закладка на %s</string>
+  <string name="morphe_video_bookmarks_already_added">Уже є закладка на %s</string>
   <string name="morphe_video_bookmarks_label_hint">Назва закладки</string>
   <string name="morphe_video_bookmarks_delete">Видалити</string>
   <!-- interaction.nativeplaylistqueue.nativePlaylistQueuePatch -->
@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"Обмеження:
 • Панелі Shorts можуть досі показувати кількість переглядів
 • Не працює з автомобільним макетом"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Приховати кнопку \"Переглянути канал\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Приховати кнопку \"Перейти на канал\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Приховати \"Відвідати спільноту\"</string>
   <string name="morphe_hide_web_search_results_title">Приховати результати вебпошуку</string>
   <string name="morphe_hide_web_search_results_summary">Приховує секцію \"Результати з інтернету\" у результатах пошуку</string>
   <string name="morphe_hide_you_may_like_section_title">Приховати секцію \"Вам може сподобатися\"</string>

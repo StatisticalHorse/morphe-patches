@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">내 프리셋</string>
+  <string name="morphe_glass_navigation_bar_preset_save">내 프리셋으로 저장</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">내 프리셋 제거</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">내 프리셋으로 저장됨</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">내 프리셋이 제거됨</string>
   <string name="morphe_glass_navigation_bar_readability_title">가독성</string>
   <string name="morphe_glass_navigation_bar_readability_summary">밝은 프로스티드 유리 뒤의 페이지는 밝게, 어두운 유리 뒤는 어둡게 처리하여 아이콘과 레이블을 명확하게 유지합니다</string>
   <string name="morphe_glass_navigation_bar_refraction_title">굴절</string>

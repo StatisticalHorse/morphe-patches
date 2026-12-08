@@ -1246,6 +1246,15 @@ Cài đặt → Phát (hoặc Tự động phát) → tự động phát video t
   <string name="morphe_hide_view_count_summary">"Hạn chế:
 • Kệ Shorts có thể vẫn hiển thị số lượt xem
 • Không hoạt động với bố cục màn hình ô tô"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Ẩn nút \"Xem kênh\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Ẩn nút \"Truy cập kênh\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Ẩn nút \'Chuyển đến trang Cộng đồng\'</string>
   <string name="morphe_hide_web_search_results_title">Ẩn kết quả tìm kiếm trên web</string>
   <string name="morphe_hide_web_search_results_summary">Ẩn phần \'Kết quả từ trang web\' khỏi kết quả tìm kiếm</string>
   <string name="morphe_hide_you_may_like_section_title">Ẩn phần \"Bạn có thể thích\"</string>
@@ -2390,7 +2399,7 @@ Ghi tự động dừng ở chế độ ẩn danh, khi danh tính tài khoản k
   <string name="morphe_custom_playback_speeds_parse_exception">Tốc độ phát tùy chỉnh không hợp lệ</string>
   <string name="morphe_custom_speed_menu_title">Menu tốc độ phát tùy chỉnh</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Bật điều khiển cao độ âm thanh</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Giọng nói nghe có cao độ cao hoặc giống như sóc khi tăng tốc độ</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Giọng nói nghe cao vút hoặc giống như sóc khi tăng tốc độ phát</string>
   <string name="morphe_playback_audio_time_stretching_title">Kéo dãn thời gian âm thanh</string>
   <string name="morphe_playback_audio_time_stretching_summary">Cho phép thiết lập tốc độ và cao độ một cách độc lập, có thể gây ra hiện tượng méo âm thanh</string>
   <string name="morphe_restore_old_speed_menu_title">Khôi phục menu tốc độ phát cũ</string>
@@ -2515,7 +2524,7 @@ Bấm vào đây để truy cập OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">Các bản track cộng đồng ASS/SSA sử dụng libass cho các kiểu dáng và hoạt ảnh được biên soạn. Bố cục của chúng tuân theo kịch bản thay vì các điều khiển hiển thị thông thường. Việc thiếu phông chữ có thể làm thay đổi kết quả. Nếu các thư viện gốc không thể tải được, chẳng hạn như trên một số bản cài đặt root, các bản track này sẽ không được liệt kê.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">ví dụ: ẩn Shorts, bỏ qua các đoạn được tài trợ, dừng tự động phát video</string>
-  <string name="morphe_settings_assistant_offtopic_note">Tôi chỉ tìm thấy các cài đặt để tùy chỉnh và mod ứng dụng YouTube. Hãy thử nội dung như \"ẩn Shorts\" hoặc \"bỏ qua các đoạn được tài trợ\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Tôi chỉ tìm thấy các cài đặt để tùy chỉnh và mod ứng dụng YouTube. Hãy thử nội dung như \"ẩn Shorts\" hoặc \"bỏ qua các phân đoạn được tài trợ\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Giao diện</string>
   <string name="morphe_youtube_builtin_appearance_path">Cài đặt &gt; Chung &gt; Giao diện</string>
   <string name="morphe_youtube_builtin_appearance_does">Chọn giao diện sáng hoặc tối, hoặc theo cài đặt của điện thoại.</string>

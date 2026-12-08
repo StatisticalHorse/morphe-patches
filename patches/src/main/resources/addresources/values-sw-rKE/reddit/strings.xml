@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Mipangilio yangu</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Hifadhi kama Mipangilio yangu</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Ondoa Mipangilio yangu</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Imehifadhiwa kama Mipangilio yangu</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Mipangilio yangu imeondolewa</string>
   <string name="morphe_glass_navigation_bar_readability_title">Usomeshaji</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Huiweka ukurasa nyuma ya glasi nyepesi ya Frosted kuwa ya rangi nyepesi na kuiweka kuwa ya rangi nzito nyuma ya glasi nzito, ili aikoni na lebo ziendelee kuwa wazi</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Mchepuko</string>

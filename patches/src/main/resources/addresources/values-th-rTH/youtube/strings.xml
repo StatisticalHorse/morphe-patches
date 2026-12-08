@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"ข้อจำกัด:
 • ชั้นวาง Shorts อาจยังคงแสดงจำนวนการดู
 • ไม่ทำงานกับรูปแบบการแสดงผลสำหรับรถยนต์"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">ซ่อนปุ่ม \'ดูช่อง\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">ซ่อนปุ่ม \'ไปที่ช่อง\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">ซ่อนปุ่ม \'เยี่ยมชมชุมชน\'</string>
   <string name="morphe_hide_web_search_results_title">ซ่อนผลลัพธ์การค้นหาบนเว็บ</string>
   <string name="morphe_hide_web_search_results_summary">ซ่อนส่วน \'ผลลัพธ์จากเว็บ\' จากผลการค้นหา</string>
   <string name="morphe_hide_you_may_like_section_title">ซ่อนส่วน \'คุณอาจชอบ\'</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">ความเร็วในการเล่นที่กําหนดเองไม่ถูกต้อง</string>
   <string name="morphe_custom_speed_menu_title">เมนูกำหนดความเร็วในการเล่นแบบกำหนดเอง</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">เปิดใช้งานการควบคุมระดับเสียง</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">เสียงพูดจะแหลมสูงหรือเหมือนชิปมังก์เมื่อเร่งความเร็ว</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">เสียงจะสูงหรือเหมือนเสียงกระรอกเมื่อเร่งความเร็ว</string>
   <string name="morphe_playback_audio_time_stretching_title">การยืดเวลาของเสียง</string>
   <string name="morphe_playback_audio_time_stretching_summary">อนุญาตให้ตั้งค่าความเร็วและระดับเสียงโดยอิสระ อาจทำให้เกิดข้อผิดพลาดด้านเสียง</string>
   <string name="morphe_restore_old_speed_menu_title">คืนค่าเมนูความเร็วในการเล่นแบบเก่า</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">แทร็กชุมชน ASS/SSA ใช้ libass สำหรับรูปแบบและแอนิเมชันที่สร้างขึ้น การจัดวางจะดำเนินตามสคริปต์มากกว่าการควบคุมรูปลักษณ์ปกติ แบบอักษรที่ขาดหายไปอาจทำให้ผลลัพธ์เปลี่ยนแปลง หากไม่สามารถโหลดไลบรารีพื้นฐานได้ เช่น ในการติดตั้งแบบ root บางรายการ แทร็กเหล่านี้จะไม่ถูกแสดงรายการ</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">เช่น ซ่อน Shorts, ข้ามช่วงที่ได้รับการสนับสนุน, หยุดการเล่นวิดีโออัตโนมัติ</string>
-  <string name="morphe_settings_assistant_offtopic_note">ฉันพบเพียงการตั้งค่าเพื่อปรับแต่งและดัดแปลงแอป YouTube ลองใช้คำว่า \"ซ่อน Shorts\" หรือ \"ข้ามช่วงที่ได้รับการสนับสนุน\"</string>
+  <string name="morphe_settings_assistant_offtopic_note">ฉันพบเพียงการตั้งค่าเพื่อปรับแต่งและม็อดแอป YouTube เท่านั้น ลองใช้คำสั่งอย่าง \"ซ่อน Shorts\" หรือ \"ข้ามช่วงที่ได้รับการสนับสนุน\"</string>
   <string name="morphe_youtube_builtin_appearance_title">หน้าตา</string>
   <string name="morphe_youtube_builtin_appearance_path">การตั้งค่า &gt; ทั่วไป &gt; รูปลักษณ์</string>
   <string name="morphe_youtube_builtin_appearance_does">เลือกธีมสว่างหรือมืด หรือตั้งค่าตามโทรศัพท์ของคุณ</string>

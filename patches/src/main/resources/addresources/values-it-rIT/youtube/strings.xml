@@ -1245,6 +1245,15 @@ Impostazioni → Riproduzione (o Autoplay) → Riproduci il video successivo aut
   <string name="morphe_hide_view_count_summary">"Limitazioni:
 • Le sezioni short potrebbero ancora mostrare il numero di visualizzazioni
 • Non funziona con il layout automotive"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Nascondi il pulsante \"Visualizza canale\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Nascondi il pulsante \"Visita canale\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Nascondi il pulsante \"Visita la community\"</string>
   <string name="morphe_hide_web_search_results_title">Nascondi i risultati della ricerca web</string>
   <string name="morphe_hide_web_search_results_summary">Nasconde la sezione \'Risultati dal web\' dai risultati di ricerca</string>
   <string name="morphe_hide_you_may_like_section_title">Nascondi la sezione \'Potrebbe piacerti\'</string>
@@ -2389,7 +2398,7 @@ La registrazione automatica si arresta in modalità incognito, quando l'identit�
   <string name="morphe_custom_playback_speeds_parse_exception">Velocità di riproduzione personalizzata non valida</string>
   <string name="morphe_custom_speed_menu_title">Menù velocità di riproduzione personalizzato</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Abilita controlli pitch audio</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Le voci suonano acute o come scoiattoli quando vengono accelerate</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Le voci suonano acute o come quelle dei chipmunk quando vengono accelerate</string>
   <string name="morphe_playback_audio_time_stretching_title">Time stretching audio</string>
   <string name="morphe_playback_audio_time_stretching_summary">Consente di impostare velocità e pitch indipendentemente, potrebbe causare artefatti audio</string>
   <string name="morphe_restore_old_speed_menu_title">Ripristina il vecchio menù della velocità di riproduzione</string>

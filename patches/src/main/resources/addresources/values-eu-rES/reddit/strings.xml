@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Nire konfigurazioa</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Gorde Nire konfigurazio gisa</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Kendu Nire konfigurazioa</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Nire konfigurazio gisa gordeta</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Nire konfigurazioa kenduta</string>
   <string name="morphe_glass_navigation_bar_readability_title">Irizgarritasuna</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Beilago frosty argia dagoenean atzealdeko orria argitzen du eta beilago iluna dagoenean iluntzen du, ikonak eta etiketak argiak izan dazen own</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Errefrakzioa</string>

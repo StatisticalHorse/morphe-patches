@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">माझे प्रीसेट</string>
+  <string name="morphe_glass_navigation_bar_preset_save">माझे प्रीसेट म्हणून जतन करा</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">माझे प्रीसेट काढून टाका</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">माझे प्रीसेट म्हणून जतन केले</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">माझे प्रीसेट काढून टाकले</string>
   <string name="morphe_glass_navigation_bar_readability_title">वाचनीयता</string>
   <string name="morphe_glass_navigation_bar_readability_summary">लाईट फ्रॉस्टेड ग्लासच्या मागे असलेले पेज हलके करते आणि डार्क ग्लासच्या मागे ते गडद करते, जेणेकरून आयकॉन आणि लेबल्स स्पष्ट दिसतील</string>
   <string name="morphe_glass_navigation_bar_refraction_title">रिफ्रॅक्शन</string>

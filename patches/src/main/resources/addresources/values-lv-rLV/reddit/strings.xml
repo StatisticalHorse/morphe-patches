@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Mans priekšiestatījums</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Saglabāt kā Mans priekšiestatījums</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Nodzēst Manu priekšiestatījumu</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Saglabāts kā Mans priekšiestatījums</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Mans priekšiestatījums dzēsts</string>
   <string name="morphe_glass_navigation_bar_readability_title">Lasāmība</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Atgaiso lapu aiz gaiša matēva stikla un pagaistino to aiz tumšā stikla, lai ikonas un apraksti paliktu skaidri</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Refrakcija</string>

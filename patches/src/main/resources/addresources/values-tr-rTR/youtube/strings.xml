@@ -1246,6 +1246,15 @@ Ayarlar → Oynatma (veya Otomatik Oynatma) → Sonraki videoyu otomatik oynat"<
   <string name="morphe_hide_view_count_summary">"Sınırlamalar:
 • Shorts rafları yine de görüntülenme sayılarını gösterebilir
 • Otomotiv düzeniyle çalışmaz"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\'Kanalı görüntüle\' düğmesini gizle</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\'Kanalı ziyaret et\' düğmesini gizle</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">\'Topluluğu Ziyaret Et\' düğmesini gizle</string>
   <string name="morphe_hide_web_search_results_title">Web arama sonuçlarını gizle</string>
   <string name="morphe_hide_web_search_results_summary">Arama sonuçlarından \'Web\'den sonuçlar\' bölümünü gizler</string>
   <string name="morphe_hide_you_may_like_section_title">Aramadaki \'Hoşunuza gidebilecekler\' kısmını gizle</string>
@@ -2391,7 +2400,7 @@ Gizli moddayken, hesap kimliği kullanılamadığında veya farklı bir hesaba g
   <string name="morphe_custom_playback_speeds_parse_exception">Geçersiz özel oynatma hızları</string>
   <string name="morphe_custom_speed_menu_title">Özel oynatma hızı menüsü</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Ses perdesi kontrollerini etkinleştir</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Hızlandırıldığında sesler tiz veya sincap sesi gibi çıkıyor</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Hızlandırıldığında sesler tiz veya sincap gibi çıkıyor</string>
   <string name="morphe_playback_audio_time_stretching_title">Ses zaman genişletme</string>
   <string name="morphe_playback_audio_time_stretching_summary">Hızın ve perdenin birbirinden bağımsız olarak ayarlanmasına izin verir, ses bozulmalarına neden olabilir</string>
   <string name="morphe_restore_old_speed_menu_title">Eski oynatma hızı menüsünü geri getir</string>
@@ -2516,7 +2525,7 @@ OpenRouter.ai'yi açmak için buraya dokunun"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA topluluk izleri, yazarlı stiller ve animasyonlar için libass kullanır. Düzenleri, normal görünüm kontrollerinden ziyade betiği takip eder. Eksik yazı tipleri sonucu değiştirebilir. Bazı root kurulumlarında olduğu gibi yerel kütüphaneler yüklenemezse, bu izler listelenmez.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">ör. Shorts\'ları gizle, sponsorlu bölümleri atla, videoların otomatik oynatılmasını durdur</string>
-  <string name="morphe_settings_assistant_offtopic_note">Yalnızca YouTube uygulamasını özelleştirmek ve modlamak için ayarlar bulabiliyorum. \"Shorts\'ları gizle\" veya \"sponsorlu bölümleri atla\" gibi bir şey deneyin.</string>
+  <string name="morphe_settings_assistant_offtopic_note">Sadece YouTube uygulamasını özelleştirmek ve modlamak için ayarlar bulabiliyorum. \"Shorts\'ları gizle\" veya \"sponsorlu bölümleri atla\" gibi bir şeyler deneyin.</string>
   <string name="morphe_youtube_builtin_appearance_title">Görünüm</string>
   <string name="morphe_youtube_builtin_appearance_path">Ayarlar &gt; Genel &gt; Görünüm</string>
   <string name="morphe_youtube_builtin_appearance_does">Açık veya koyu temayı seçer ya da telefonunuzu takip eder.</string>

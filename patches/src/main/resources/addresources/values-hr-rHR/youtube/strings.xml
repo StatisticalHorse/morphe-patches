@@ -1246,6 +1246,15 @@ Postavke → Reprodukcija (ili Automatsko reproduciranje) → Automatski reprodu
   <string name="morphe_hide_view_count_summary">"Ograničenja:
 • Police s Shorts videima možda će i dalje prikazivati broj pregleda
 • Ne radi s automobilskim rasporedom"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Sakrij tipku \"Pogledaj kanal\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Sakrij tipku \"Posjeti kanal\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Sakrij tipku \"Posjeti zajednicu\"</string>
   <string name="morphe_hide_web_search_results_title">Sakrij web rezultate pretrage</string>
   <string name="morphe_hide_web_search_results_summary">Smiče \'Rezultat s weba\' odjeljak iz rezultata pretraživanja</string>
   <string name="morphe_hide_you_may_like_section_title">Sakrij \'Možda će vam se svidjeti\'</string>
@@ -2515,7 +2524,7 @@ Dodirnite ovdje za otvaranje OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA zajednički tragovi koriste libass za autora stilove i animacije. Njihov raspored prati skriptu, a ne uobičajene kontrole izgleda. Nedostajući fontovi mogu promijeniti rezultat. Ako se izvorne knjižnice ne mogu učitati, kao što je slučaj na nekim root instalacijama, ovi tragovi nisu navedeni.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">npr. sakrij Shorts, preskoči sponzorirane segmente, zaustavi automatsko reproduciranje videozapisa</string>
-  <string name="morphe_settings_assistant_offtopic_note">Pronašao sam samo postavke za prilagodbu i modifikaciju aplikacije YouTube. Isprobaj nešto kao \"sakrij Shorts\" ili \"preskoči sponzorirane segmente\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Pronađem samo postavke za prilagodbu i modifikaciju YouTube aplikacije. Isprobajte nešto poput \"sakrij Shorts\" ili \"preskoči sponzorirane dijelove\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Izgled</string>
   <string name="morphe_youtube_builtin_appearance_path">Postavke &gt; Općenito &gt; Izgled</string>
   <string name="morphe_youtube_builtin_appearance_does">Odabire svijetlu ili tamnu temu ili prati postavke vašeg telefona.</string>

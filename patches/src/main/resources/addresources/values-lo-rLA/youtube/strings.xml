@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"ຂໍ້ຈຳກັດ:
 • ຊັ້ນ Shorts ອາດຈະຍັງສະແດງຈຳນວນການເບິ່ງ
 • ບໍ່ສາມາດໃຊ້ໄດ້ກັບຮູບແບບສຳລັບລົດຍົນ"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">ເຊື່ອງປຸ່ມ \'ເບິ່ງຊ່ອງ\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">ເຊື່ອງປຸ່ມ \'ໄປທີ່ຊ່ອງ\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">ເຊື່ອງປຸ່ມ \'ໄປທີ່ຄອມມູນິຕີ້\'</string>
   <string name="morphe_hide_web_search_results_title">ເຊື່ອງຜົນການຄົ້ນຫາເວັບ</string>
   <string name="morphe_hide_web_search_results_summary">ເຊື່ອງພາກ \'ຜົນລັດຈາກເວັບ\' ຈາກຜົນການຄົ້ນຫາ</string>
   <string name="morphe_hide_you_may_like_section_title">ເຊື່ອງສ່ວນ \'ທ່ານອາດຈະມັກ\'</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">ຄວາມໄວໃນການຫຼິ້ນແບບກຳນົດເອງບໍ່ຖືກຕ້ອງ</string>
   <string name="morphe_custom_speed_menu_title">ເມນູຄວາມໄວໃນການຫຼິ້ນແບບກຳນົດເອງ</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">ເປີດໃຊ້ການຄວບຄຸມລະດັບສຽງ</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">ສຽງເວົ້າຈະມີໂທນສູງ ຫຼື ຄືກັບສຽງກະຮອກ ເມື່ອເພີ່ມຄວາມໄວ</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">ສຽງຈະດັງແຫຼມ ຫຼື ຄືກັບສຽງກະຮອກເວລາເລັ່ງຄວາມໄວ</string>
   <string name="morphe_playback_audio_time_stretching_title">ການຍືດເວລາຂອງສຽງ</string>
   <string name="morphe_playback_audio_time_stretching_summary">ອະນຸຍາດໃຫ້ຕັ້ງຄ່າຄວາມໄວ ແລະ ລະດັບສຽງແຍກກັນ, ເຊິ່ງອາດເຮັດໃຫ້ເກີດສຽງລົບກວນ</string>
   <string name="morphe_restore_old_speed_menu_title">ຄືນຄ່າເມນູຄວາມໄວໃນການຫຼິ້ນແບບເກົ່າ</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">ແທຣັກຊຸມຊົນ ASS/SSA ໃຊ້ libass ສຳລັບຮູບແບບ ແລະ ແອນິເມຊັນທີ່ຖືກສ້າງຂຶ້ນ. ການຈັດວາງຂອງພວກມັນຈະປະຕິບັດຕາມສະຄຣິບ ແທນທີ່ຈະເປັນການຄວບຄຸມຮູບລັກສະນະປົກກະຕິ. ຟອນທີ່ຫາຍໄປອາດເຮັດໃຫ້ຜົນລັບປ່ຽນແປງ. ຖ້າບໍ່ສາມາດໂຫຼດໄລບຣາຣີທ້ອງຖິ່ນໄດ້, ເຊັ່ນໃນບາງການຕິດຕັ້ງ root, ແທຣັກເຫຼົ່ານີ້ຈະບໍ່ຖືກສະແດງລາຍຊື່.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">ຕົວຢ່າງ: ຊ່ອນ Shorts, ຂ້າມສ່ວນທີ່ໄດ້ຮັບການອຸປະຖຳ, ຢຸດການຫຼິ້ນວິດີໂອອັດຕະໂນມັດ</string>
-  <string name="morphe_settings_assistant_offtopic_note">ຂ້ອຍພົບພຽງແຕ່ການຕັ້ງຄ່າເພື່ອປັບແຕ່ງ ແລະ ດັດແກ້ແອັບ YouTube ເທົ່ານັ້ນ. ລອງໃຊ້ຄຳສັ່ງເຊັ່ນ \"ຊ່ອນ Shorts\" ຫຼື \"ຂ້າມສ່ວນທີ່ໄດ້ຮັບການອຸປະຖຳ\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">ຂ້ອຍພົບພຽງແຕ່ການຕັ້ງຄ່າເພື່ອປັບແຕ່ງ ແລະ ດັດແກ້ແອັບ YouTube ເທົ່ານັ້ນ. ລອງໃຊ້ຄຳສັ່ງເຊັ່ນ \"ເຊື່ອງ Shorts\" ຫຼື \"ຂ້າມສ່ວນທີ່ໄດ້ຮັບການສະໜັບສະໜູນ\".</string>
   <string name="morphe_youtube_builtin_appearance_title">ຮູບລັກສະນະ</string>
   <string name="morphe_youtube_builtin_appearance_path">ການຕັ້ງຄ່າ &gt; ທົ່ວໄປ &gt; ຮູບລັກສະນະ</string>
   <string name="morphe_youtube_builtin_appearance_does">ເລືອກຮູບແບບສີອ່ອນ ຫຼື ສີເຂັ້ມ, ຫຼື ໃຫ້ເປັນໄປຕາມໂທລະສັບຂອງທ່ານ.</string>

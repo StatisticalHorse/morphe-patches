@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"Ограничения:
 • В разделах Shorts количество просмотров может всё равно отображаться
 • Не работает с автомобильным интерфейсом"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Скрыть кнопку \"Посмотреть канал\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Скрыть кнопку \"Перейти на канал\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Скрыть кнопку \"Посетить сообщество\"</string>
   <string name="morphe_hide_web_search_results_title">Скрыть результаты веб-поиска</string>
   <string name="morphe_hide_web_search_results_summary">Скрывает раздел \"Результаты из Интернета\" в результатах поиска</string>
   <string name="morphe_hide_you_may_like_section_title">Скрыть раздел \"Вам может понравиться\"</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">Недопустимые значения скоростей воспроизведения</string>
   <string name="morphe_custom_speed_menu_title">Пользовательское меню скорости воспроизведения</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Включить управление высотой звука</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Голоса звучат слишком высоко или как у бурундуков при ускорении воспроизведения</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">При ускорении голоса звучат слишком высоко или напоминают голоса бурундуков</string>
   <string name="morphe_playback_audio_time_stretching_title">Растяжение звука по времени</string>
   <string name="morphe_playback_audio_time_stretching_summary">Позволяет независимо настраивать скорость и высоту звука, что может привести к появлению аудиоартефактов</string>
   <string name="morphe_restore_old_speed_menu_title">Восстановить старое меню скорости воспроизведения</string>

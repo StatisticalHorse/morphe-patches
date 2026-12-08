@@ -1244,6 +1244,15 @@ Settings → Playback (বা Autoplay) → Autoplay next video"</string>
   <string name="morphe_hide_view_count_summary">"সীমাবদ্ধতা:
 • Shorts শ্বেল্ফবোৰত possibly ভিউৰ সংখ্যা দেখুৱাব পাৰে
 • অটোমেটিভ লেআউটৰ সৈতে কাম নকৰে"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\'চেনেলটো চাওক\' বুটামটো লুকুৱাওক</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\'চেনেলটোলৈ যাওক\' বুটামটো লুকুৱাওক</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">\'Community লৈ যাওক\' বুটামটো লুকুৱাওক</string>
   <string name="morphe_hide_web_search_results_title">ৱেব সন্ধানৰ ফলাফলসমূহ লুকুৱাওক</string>
   <string name="morphe_hide_web_search_results_summary">অনুসন্ধানৰ ফলাফলৰ পৰা \'ৱেবৰ পৰা ফলাফল\' অংশটো লুকুৱাই ৰাখে</string>
   <string name="morphe_hide_you_may_like_section_title">\'আপুনি ভাল পাব পাৰে\' অংশটো লুকুৱাওক</string>
@@ -2388,7 +2397,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">অবৈধ কষ্টম প্লেবেক স্পীড</string>
   <string name="morphe_custom_speed_menu_title">কাষ্টম প্লেবেক স্পীড মেনু</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">অডিঅ’ পিচ নিয়ন্ত্ৰণসমূহ সক্ৰিয় কৰক</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">গতি বৃদ্ধি কৰিলে কণ্ঠস্বৰবোৰ উচ্চ পিচৰ বা চিপমাংকৰ দৰে শুনা যায়</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">গতি বৃদ্ধি কৰিলে কণ্ঠস্বৰ উচ্চ পিচৰ বা চিপমঙ্কৰ দৰে শুনা যায়</string>
   <string name="morphe_playback_audio_time_stretching_title">অডিঅ’ টাইম ষ্ট্ৰেচিং</string>
   <string name="morphe_playback_audio_time_stretching_summary">গতি আৰু পিচ স্বতন্ত্ৰকৈ নিৰ্ধাৰণ কৰিবলৈ অনুমতি দিয়ে, ই অডিঅ’ আৰ্টিফেক্টৰ সৃষ্টি কৰিব পাৰে</string>
   <string name="morphe_restore_old_speed_menu_title">পুৰণি প্লেবেক স্পীড মেনু পুনৰুদ্ধাৰ কৰক</string>
@@ -2513,7 +2522,7 @@ OpenRouter.ai খুলিবলৈ ইয়াত টিপক"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA সম্প্ৰদায়ৰ ট্ৰেকসমূহে লেখকৰ শৈলী আৰু এনিমেশ্বনৰ বাবে libass ব্যৱহাৰ কৰে। ইয়াৰ লেআউটে সাধাৰণ উপস্থিতি নিয়ন্ত্ৰকৰ পৰিৱৰ্তে স্ক্ৰিপ্টক অনুসৰণ কৰে। ফন্টৰ অভাৱত ফলাফল সলনি হ\'ব পাৰে। যদি নেটিভ লাইব্ৰেৰীসমূহ লোড কৰিব পৰা নাযায়, যেনে কিছুমান ৰুট ইনষ্টলৰ ক্ষেত্ৰত, তেন্তে এই ট্ৰেকসমূহ তালিকাভুক্ত কৰা নহয়।</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">যেনে, Shorts লুকুওক, স্পনছৰড চেগমেণ্টবোৰ স্কিপ কৰক, ভিডিঅ’ অটোপ্লে হোৱা বন্ধ কৰক</string>
-  <string name="morphe_settings_assistant_offtopic_note">মই কেৱল YouTube এপটো কাস্টমাইজ আৰু মড কৰিবলৈ ছেটিংছবোৰহে পাওঁ। \"Shorts লুকুওক\" বা \"স্পনছৰড চেগমেণ্টবোৰ স্কিপ কৰক\"ৰ দৰে কিবা চেষ্টা কৰক।</string>
+  <string name="morphe_settings_assistant_offtopic_note">মই কেৱল YouTube এপটো কাস্টমাইজ আৰু মড কৰিবলৈ ছেটিংছবোৰহে বিচাৰি পাওঁ। \"hide Shorts\" বা \"skip sponsored segments\" ৰ দৰে কিবা চেষ্টা কৰক।</string>
   <string name="morphe_youtube_builtin_appearance_title">ৰূপ</string>
   <string name="morphe_youtube_builtin_appearance_path">Settings &gt; General &gt; Appearance</string>
   <string name="morphe_youtube_builtin_playback_in_feeds_title">ফিডত প্লেবেক</string>

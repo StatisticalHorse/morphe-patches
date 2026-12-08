@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Mon préréglage</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Enregistrer comme \'Mon préréglage\'</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Supprimer \'Mon préréglage\'</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Enregistré comme \'Mon préréglage\'</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Mon préréglage supprimé</string>
   <string name="morphe_glass_navigation_bar_readability_title">Lisibilité</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Éclaircit la page derrière le verre dépoli clair et l\'assombrit derrière le verre sombre, afin que les icônes et les libellés restent nets</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Réfraction</string>

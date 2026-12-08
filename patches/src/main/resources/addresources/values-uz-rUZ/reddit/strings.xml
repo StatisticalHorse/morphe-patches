@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Mening sozlamam</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Mening sozlamam sifatida saqlash</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Mening sozlamamni o\'chirish</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Mening sozlamam sifatida saqlandi</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Mening sozlamam o\'chirildi</string>
   <string name="morphe_glass_navigation_bar_readability_title">O\'qilishi</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Yorug\' xira shisha orqasidagi sahifani yoritadi va to\'q shisha orqasidagi sahifani qorong\'ilashtiradi, shunda piktogrammalar va yozuvlar aniq ko\'rinadi</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Sinuv</string>

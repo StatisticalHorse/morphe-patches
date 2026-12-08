@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">El meu preset</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Desa com a El meu preset</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Elimina El meu preset</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Desat com a El meu preset</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">El meu preset eliminat</string>
   <string name="morphe_glass_navigation_bar_readability_title">Legibilitat</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Enclareix la pàgina darrere del vidre esmerilat clar i l\'obscureix darrere del vidre fosc, de manera que les icones i les etiquetes es mantinguin clares</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Refracció</string>

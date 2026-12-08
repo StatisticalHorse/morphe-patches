@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Benim ön ayarım</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Benim ön ayarım olarak kaydet</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Benim ön ayarımı kaldır</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Benim ön ayarım olarak kaydedildi</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Benim ön ayarım kaldırıldı</string>
   <string name="morphe_glass_navigation_bar_readability_title">Okunabilirlik</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Simgelerin ve etiketlerin net kalması için açık renkli buzlu cam arkasındaki sayfayı aydınlatır, koyu renkli cam arkasındakini ise koyulaştırır</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Kırılma</string>

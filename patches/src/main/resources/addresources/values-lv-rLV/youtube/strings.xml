@@ -1246,6 +1246,15 @@ Iestatījumi → Atskaņošana (vai Automātiska atskaņošana) → Automātiski
   <string name="morphe_hide_view_count_summary">"Ierobežojumi:
 • Shorts plauktos joprojām var būt redzams skatījumu skaits
 • Nedarbojas ar automobiļu izkārtojumu"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Slēpt pogu \"Skatīt kanālu\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Slēpt pogu \"Apmeklēt kanālu\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Slēpt pogu \"Apmeklēt kopienu\"</string>
   <string name="morphe_hide_web_search_results_title">Slēpt tīmekļa meklēšanas rezultātus</string>
   <string name="morphe_hide_web_search_results_summary">Slēpj sadaļu \"Result from the web\" meklēšanas rezultātos</string>
   <string name="morphe_hide_you_may_like_section_title">Slēpt sadaļu \"Varbūt jums patiks\"</string>
@@ -2390,7 +2399,7 @@ Automātiskā reģistrācija pārtraucas incognito režīmā, ja konta identitā
   <string name="morphe_custom_playback_speeds_parse_exception">Nederīgi pielāgoti atskaņošanas ātrumi</string>
   <string name="morphe_custom_speed_menu_title">Pielāgota atskaņošanas ātruma izvēlne</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Iespējot audio augstuma kontroli</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Paātrinot, balsis skan augstu vai kā chipmunkam</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Paātrinot atskaņošanu, balsoņi skan augstu vai kā chipmunkam</string>
   <string name="morphe_playback_audio_time_stretching_title">Audio laika stiepšana</string>
   <string name="morphe_playback_audio_time_stretching_summary">Ļauj neatkarīgi iestatīt ātrumu un augstumu, kas var izraisīt audio artefaktus</string>
   <string name="morphe_restore_old_speed_menu_title">Atjaunot veco atskaņošanas ātruma izvēlni</string>
@@ -2515,7 +2524,7 @@ Pieskarieties šeit, lai atvērtu OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA kopienas izseki izmanto libass autora veidotiem stiliem un animācijām. To izkārtojums seko skriptam, nevis parastajām izskata vadības ierīcēm. Trūkstoši fonti var mainīt rezultātu. Ja natīvās bibliotēkas nevar ielādēt, piemēram, dažnās root instalācijās, šīs izsekes netiek uzskaitītas.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">piemēram, slēpt Shorts, izlaist sponsorētos segmentus, apturēt video automātisku atskaņošanu</string>
-  <string name="morphe_settings_assistant_offtopic_note">Es atrodu tikai iestatījumus YouTube lietotnes pielagošanai un modifikācijai. Pamēģiniet kaut ko šādu: \"slēpt Shorts\" vai \"izlaist sponsorētos segmentus\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Es atrodu tikai iestatījumus YouTube lietotnes pielagošanai un modificēšanai. Pamēģini kaut ko šādu: \"slēpt Shorts\" vai \"izlaist sponsorētos segmentus\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Izskats</string>
   <string name="morphe_youtube_builtin_appearance_path">Iestatījumi &gt; Vispārēji &gt; Izskats</string>
   <string name="morphe_youtube_builtin_appearance_does">Izvēlas gaišu vai tumšu tēmu vai pielāgojas tālruņa iestatījumiem.</string>

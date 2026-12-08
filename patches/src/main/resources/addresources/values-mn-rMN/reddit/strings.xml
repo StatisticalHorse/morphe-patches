@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Миний урьдчилсан тохиргоо</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Миний урьдчилсан тохиргоогоор хадгалах</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Миний урьдчилсан тохиргоог устгах</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Миний урьдчилсан тохиргоогоор хадгалалаа</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Миний урьдчилсан тохиргоог устгалаа</string>
   <string name="morphe_glass_navigation_bar_readability_title">Уншигдах байдал</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Цайвар бүрсийн шилний ард хуудсыг гэрэлтгэж, бараан шилний ард бараан болгосноор дүрс болон шошгонуудыг тод харагдуулна</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Гуялт</string>

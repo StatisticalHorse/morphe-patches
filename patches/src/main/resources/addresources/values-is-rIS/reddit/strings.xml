@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Mín forstilling</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Vista sem mína forstilling</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Fjarlæga mína forstilling</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Vistað sem mín forstilling</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Mín forstilling fjarlægð</string>
   <string name="morphe_glass_navigation_bar_readability_title">Lesileiki</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Ljósar upp síðuna á bak við ljóst frostað gler og myrkkar hana á bak við dimmt gler, svo tákn og merkingar haldist skýrar</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Ljósbrot</string>

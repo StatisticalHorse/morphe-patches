@@ -1246,6 +1246,15 @@ Configuración → Reproducción (o Reproducción automática) → Reproducción
   <string name="morphe_hide_view_count_summary">"Limitaciones:
 • Las estanterías de Shorts pueden seguir mostrando el número de visualizaciones
 • No funciona con el diseño para automóviles"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Ocultar botón \"Ver canal\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Ocultar botón \"Visitar canal\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Ocultar botón \"Visitar comunidad\"</string>
   <string name="morphe_hide_web_search_results_title">Ocultar resultados de búsqueda web</string>
   <string name="morphe_hide_web_search_results_summary">Oculta la sección \'Resultado de la web\' de los resultados de búsqueda</string>
   <string name="morphe_hide_you_may_like_section_title">Ocultar sección \'Quizás te guste\'</string>
@@ -2515,7 +2524,7 @@ Pulsa aquí para abrir OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">Las pistas comunitarias ASS/SSA utilizan libass para los estilos y animaciones creados. Su diseño sigue el guion en lugar de los controles de apariencia normales. La falta de fuentes puede cambiar el resultado. Si las librerías nativas no se pueden cargar, como ocurre en algunas instalaciones con root, estas pistas no aparecen en la lista.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">p. ej., ocultar Shorts, saltar segmentos patrocinados, detener la reproducción automática de videos</string>
-  <string name="morphe_settings_assistant_offtopic_note">Solo encuentro ajustes para personalizar y modificar la aplicación de YouTube. Prueba algo como \"ocultar Shorts\" o \"saltar segmentos patrocinados\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Solo encuentro ajustes para personalizar y modificar la aplicación de YouTube. Prueba algo como \"ocultar Shorts\" o \"omitir segmentos patrocinados\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Apariencia</string>
   <string name="morphe_youtube_builtin_appearance_path">Configuración &gt; General &gt; Aspecto</string>
   <string name="morphe_youtube_builtin_appearance_does">Elige un tema claro u oscuro, o sigue la configuración de tu teléfono.</string>

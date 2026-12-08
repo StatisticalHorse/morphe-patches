@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Pre presetul meu</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Salvează ca Pre presetul meu</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Elimină Pre presetul meu</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Salvat ca Pre presetul meu</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Pre presetul meu a fost eliminat</string>
   <string name="morphe_glass_navigation_bar_readability_title">Lizibilitate</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Luminizează pagina din spatele sticlei mate deschise și o întunecă în spatele sticlei întunecate, astfel încât pictogramele și etichetele să rămână clare</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Refracție</string>

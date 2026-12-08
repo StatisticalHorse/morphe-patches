@@ -1246,6 +1246,15 @@ Android एक्सेसिबिलिटी सेटिंग्स और 
   <string name="morphe_hide_view_count_summary">"सीमाएँ:
 • Shorts शेल्फ्स अभी भी व्यू काउंट दिखा सकते हैं
 • ऑटोमोटिव लेआउट के साथ काम नहीं करता"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">\'चैनल देखें\' बटन छुपाएं</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">\'चैनल पर जाएं\' बटन छुपाएं</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">\'समुदाय पर जाएं\' बटन छुपाएं</string>
   <string name="morphe_hide_web_search_results_title">वेब खोज परिणाम छुपाएं</string>
   <string name="morphe_hide_web_search_results_summary">सर्च परिणामों से \'वेब से परिणाम\' सेक्शन छुपाता है</string>
   <string name="morphe_hide_you_may_like_section_title">\'आपको पसंद हो सकता है\' अनुभाग छुपाएं</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">अमान्य कस्टम प्लेबैक स्पीड</string>
   <string name="morphe_custom_speed_menu_title">कस्टम प्लेबैक गति मेनू</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">ऑडियो पिच नियंत्रण सक्षम करें</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">गति बढ़ाने पर आवाज़ें बहुत तीखी या चिपमंक्स की तरह लगती हैं</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">गति बढ़ाने पर आवाजें बहुत तीखी या चिपमंक्स जैसी सुनाई देती हैं</string>
   <string name="morphe_playback_audio_time_stretching_title">ऑडियो समय विस्तारण</string>
   <string name="morphe_playback_audio_time_stretching_summary">गति और पिच को स्वतंत्र रूप से सेट करने की अनुमति देता है, इससे ऑडियो कलाकृतियाँ हो सकती हैं</string>
   <string name="morphe_restore_old_speed_menu_title">पुराने प्लेबैक स्पीड मेनू को पुनर्स्थापित करें</string>
@@ -2515,7 +2524,7 @@ OpenRouter.ai खोलने के लिए यहां टैप करे�
   <string name="morphe_captions_about_community_ass_summary">ASS/SSA कम्युनिटी ट्रैक ऑथर्ड स्टाइल और एनिमेशन के लिए libass का उपयोग करते हैं। उनका लेआउट सामान्य अपीयरेंस कंट्रोल के बजाय स्क्रिप्ट का पालन करता है। अनुपस्थित फ़ॉन्ट परिणाम को बदल सकते हैं। यदि नेटिव लाइब्रेरी लोड नहीं की जा सकती हैं, जैसा कि कुछ रूट इंस्टॉल पर होता है, तो ये ट्रैक सूचीबद्ध नहीं होते हैं।</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">जैसे Shorts छिपाएं, प्रायोजित सेगमेंट छोड़ें, वीडियो ऑटोप्ले बंद करें</string>
-  <string name="morphe_settings_assistant_offtopic_note">मुझे केवल YouTube ऐप को कस्टमाइज़ और मोड करने की सेटिंग्स मिलती हैं। \"Shorts छिपाएं\" या \"प्रायोजित सेगमेंट छोड़ें\" जैसा कुछ आज़माएं।</string>
+  <string name="morphe_settings_assistant_offtopic_note">मुझे केवल YouTube ऐप को कस्टमाइज़ और मोड करने की सेटिंग्स मिलती हैं। \"Shorts छिपाएं\" या \"प्रायोजित सेगमेंट छोड़ें\" जैसा कुछ आज़माएँ।</string>
   <string name="morphe_youtube_builtin_appearance_title">दिखावट</string>
   <string name="morphe_youtube_builtin_appearance_path">सेटिंग्स &gt; सामान्य &gt; अपीयरेंस</string>
   <string name="morphe_youtube_builtin_appearance_does">एक लाइट या डार्क थीम चुनता है, या आपके फ़ोन का अनुसरण करता है।</string>

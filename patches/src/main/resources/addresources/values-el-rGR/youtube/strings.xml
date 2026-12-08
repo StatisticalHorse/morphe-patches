@@ -1246,6 +1246,15 @@ Second \"item\" text"</string>
   <string name="morphe_hide_view_count_summary">"Περιορισμοί:
 • Οι ενότητες Shorts ενδέχεται να εξακολουθούν να εμφανίζουν τους αριθμούς προβολών
 • Δεν λειτουργεί με τη διάταξη αυτοκινήτου"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Απόκρυψη κουμπιού «Προβολή καναλιού»</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Απόκρυψη κουμπιού «Επίσκεψη στο κανάλι»</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Κουμπί «Επισκεφτείτε την κοινότητα»</string>
   <string name="morphe_hide_web_search_results_title">Αποτελέσματα αναζήτησης στο διαδίκτυο</string>
   <string name="morphe_hide_web_search_results_summary">Κρύβει την ενότητα \'Αποτέλεσμα από το διαδίκτυο\' από τα αποτελέσματα αναζήτησης</string>
   <string name="morphe_hide_you_may_like_section_title">Απόκρυψη της ενότητας «Μπορεί να σας αρέσει»</string>
@@ -2390,7 +2399,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">Μη έγκυρες προσαρμοσμένες ταχύτητες αναπαραγωγής</string>
   <string name="morphe_custom_speed_menu_title">Μενού προσαρμοσμένης ταχύτητας αναπαραγωγής</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Ενεργοποίηση ελέγχων τόνου ήχου</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Οι φωνές ακούγονται υψηλές ή σαν σκίουροι όταν αυξάνεται η ταχύτητα</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Οι φωνές ακούγονται υψηλές ή σαν σκίουροι όταν αυξάνεται η ταχύτητα αναπαραγωγής</string>
   <string name="morphe_playback_audio_time_stretching_title">Διάταση χρόνου ήχου</string>
   <string name="morphe_playback_audio_time_stretching_summary">Επιτρέπει τη ρύθμιση της ταχύτητας και του τόνου ανεξάρτητα, κάτι που μπορεί να προκαλέσει παραμορφώσεις στον ήχο</string>
   <string name="morphe_restore_old_speed_menu_title">Επαναφορά παλιού μενού ταχύτητας αναπαραγωγής</string>
@@ -2515,7 +2524,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">Οι κοινοτικές τροχιές ASS/SSA χρησιμοποιούν τη libass για τους δημιουργημένους στυλ και animations. Η διάταξή τους ακολουθεί το σενάριο αντί για τους κανονικούς ελέγχους εμφάνισης. Οι ελλείπουσες γραμματοσειρές ενδέχεται να αλλάξουν το αποτέλεσμα. Εάν οι εγγενείς βιβλιοθήκες δεν μπορούν να φορτωθούν, όπως σε ορισμένες εγκαταστάσεις με root, αυτές οι τροχιές δεν εμφανίζονται.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">π.χ. απόκρυψη Shorts, παράλειψη χορηγούμενων τμημάτων, διακοπή αυτόματης αναπαραγωγής βίντεο</string>
-  <string name="morphe_settings_assistant_offtopic_note">Βρίσκω μόνο ρυθμίσεις για την προσαρμογή και την τροποποίηση της εφαρμογής YouTube. Δοκιμάστε κάτι όπως \"απόκρυψη Shorts\" ή \"παράλειψη χορηγούμενων τμημάτων\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Βρίσκω μόνο ρυθμίσεις για προσαρμογή και τροποποίηση της εφαρμογής YouTube. Δοκιμάστε κάτι όπως \"απόκρυψη Shorts\" ή \"παράλειψη χορηγούμενων τμημάτων\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Εμφάνιση</string>
   <string name="morphe_youtube_builtin_appearance_path">Ρυθμίσεις &gt; Γενικά &gt; Εμφάνιση</string>
   <string name="morphe_youtube_builtin_appearance_does">Επιλέγει ένα ανοιχτό ή σκούρο θέμα, ή ακολουθεί τις ρυθμίσεις του τηλεφώνου σας.</string>

@@ -1245,6 +1245,15 @@ Discovery تنها شناسه ویدیو را ارسال می‌کند و کوک
   <string name="morphe_hide_view_count_summary">"محدودیت‌ها:
 • قفسه‌های Shorts ممکن است همچنان تعداد بازدید را نشان دهند
 • با طرح‌بندی خودرویی کار نمی‌کند"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">پنهان‌کردن دکمهٔ \"مشاهده کانال\"</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">پنهان‌کردن دکمهٔ \"بازدید از کانال\"</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">پنهان‌کردن دکمهٔ \"بازدید از جامعه\"</string>
   <string name="morphe_hide_web_search_results_title">پنهان‌کردن نتایج جست‌وجوی وب</string>
   <string name="morphe_hide_web_search_results_summary">بخش «نتیجه از وب» را از نتایج جست‌وجو پنهان می‌کند</string>
   <string name="morphe_hide_you_may_like_section_title">پنهان‌کردن بخش «ممکن است بپسندید»</string>
@@ -2389,7 +2398,7 @@ AVC (H.264)
   <string name="morphe_custom_playback_speeds_parse_exception">سرعت‌های پخش سفارشی نامعتبرند</string>
   <string name="morphe_custom_speed_menu_title">منوی سرعت پخش سفارشی</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">فعال‌کردن کنترل‌های زیر و بمی صدا</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">هنگام افزایش سرعت، صداها زیر و شبیه به سنجاب‌ها می‌شوند</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">هنگام افزایش سرعت، صداها زیر یا شبیه به سنجاب‌ها می‌شوند</string>
   <string name="morphe_playback_audio_time_stretching_title">کشش زمانی صدا</string>
   <string name="morphe_playback_audio_time_stretching_summary">امکان تنظیم مستقل سرعت و زیر و بمی را فراهم می‌کند؛ ممکن است باعث ایجاد اختلال‌های صوتی شود</string>
   <string name="morphe_restore_old_speed_menu_title">بازیابی منوی قدیمی سرعت پخش</string>
@@ -2514,7 +2523,7 @@ AVC (H.264)
   <string name="morphe_captions_about_community_ass_summary">ترک‌های جامعه ASS/SSA برای استایل‌ها و انیمیشن‌های طراحی‌شده از libass استفاده می‌کنند. چیدمان آن‌ها به جای کنترل‌های ظاهری معمول، از اسکریپت پیروی می‌کند. نبود فونت‌های مورد نیاز ممکن است نتیجه را تغییر دهد. اگر کتابخانه‌های بومی قابل بارگذاری نباشند، مانند برخی از نصب‌های روت، این ترک‌ها فهرست نمی‌شوند.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">به‌عنوان مثال، پنهان کردن Shorts، رد کردن بخش‌های اسپانسرشده، متوقف کردن پخش خودکار ویدیوها</string>
-  <string name="morphe_settings_assistant_offtopic_note">من فقط تنظیماتی برای سفارشی‌سازی و ماد کردن اپلیکیشن YouTube پیدا می‌کنم. چیزی شبیه به \"پنهان کردن Shorts\" یا \"رد کردن بخش‌های اسپانسرشده\" را امتحان کنید.</string>
+  <string name="morphe_settings_assistant_offtopic_note">من فقط تنظیماتی برای سفارشی‌سازی و ماد کردن برنامه YouTube پیدا می‌کنم. چیزی مثل \"hide Shorts\" یا \"skip sponsored segments\" را امتحان کنید.</string>
   <string name="morphe_youtube_builtin_appearance_title">ظاهر</string>
   <string name="morphe_youtube_builtin_appearance_path">تنظیمات &gt; عمومی &gt; ظاهر</string>
   <string name="morphe_youtube_builtin_appearance_does">یک تم روشن یا تاریک را انتخاب می‌کند یا از تنظیمات گوشی شما پیروی می‌کند.</string>

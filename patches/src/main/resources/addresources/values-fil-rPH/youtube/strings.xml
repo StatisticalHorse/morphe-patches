@@ -1246,6 +1246,15 @@ Mga Setting → Playback (o Autoplay) → Autoplay ng susunod na video."</string
   <string name="morphe_hide_view_count_summary">"Mga Limitasyon:
 • Maaari pa ring magpakita ng mga bilang ng panonood ang mga Shorts shelf
 • Hindi gumagana sa automotive layout"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Itago ang button na \'Tingnan ang channel\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Itago ang button na \'Bisitahin ang channel\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Itago ang button na \'Bisitahin ang Komunidad</string>
   <string name="morphe_hide_web_search_results_title">Itago ang mga resulta ng paghahanap sa web</string>
   <string name="morphe_hide_web_search_results_summary">Itinatago ang seksyong \'Resulta mula sa web\' mula sa mga resulta ng paghahanap</string>
   <string name="morphe_hide_you_may_like_section_title">Itago ang seksyon na \'Baka magustuhan mo rin\'</string>
@@ -2390,7 +2399,7 @@ Humihinto ang automatic recording sa incognito, kapag hindi available ang identi
   <string name="morphe_custom_playback_speeds_parse_exception">Hindi balido ang custom na bilis ng pag-playback</string>
   <string name="morphe_custom_speed_menu_title">Menu ng pasadyang bilis ng playback</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Paganahin ang mga kontrol sa pitch ng audio</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Tumutunog na mataas ang pitch ng mga boses o parang chipmunk kapag pinabilis</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Mataas ang tono ng mga boses o parang chipmunk kapag pinapabilis</string>
   <string name="morphe_playback_audio_time_stretching_title">Pag-unat ng oras ng audio</string>
   <string name="morphe_playback_audio_time_stretching_summary">Pinapayagan ang pagtatakda ng bilis at pitch nang hiwalay, maaaring magdulot ng mga artifact sa audio</string>
   <string name="morphe_restore_old_speed_menu_title">Ibalik ang lumang menu ng bilis ng playback</string>
@@ -2515,7 +2524,7 @@ I-tap dito upang buksan ang OpenRouter.ai"</string>
   <string name="morphe_captions_about_community_ass_summary">Ang mga community track ng ASS/SSA ay gumagamit ng libass para sa mga authored style at animation. Ang layout ng mga ito ay sumusunod sa script sa halip na sa mga normal na appearance control. Maaaring mabago ang resulta kung may mga kulang na font. Kung hindi ma-load ang mga native library, gaya ng sa ilang root install, hindi nakalista ang mga track na ito.</string>
   <!-- misc.assistant.settingsAssistantPatch -->
   <string name="morphe_settings_assistant_hint">hal. itago ang Shorts, laktawan ang mga sponsored segment, itigil ang autoplay ng mga video</string>
-  <string name="morphe_settings_assistant_offtopic_note">Mga setting lang para i-customise at i-mod ang YouTube app ang nakikita ko. Subukan ang gaya ng \"itago ang Shorts\" o \"laktawan ang mga sponsored segment\".</string>
+  <string name="morphe_settings_assistant_offtopic_note">Mga setting lang para i-customize at i-mod ang YouTube app ang nakikita ko. Subukan ang gaya ng \"hide Shorts\" o \"skip sponsored segments\".</string>
   <string name="morphe_youtube_builtin_appearance_title">Hitsura</string>
   <string name="morphe_youtube_builtin_appearance_path">Settings &gt; General &gt; Appearance</string>
   <string name="morphe_youtube_builtin_appearance_does">Pipili ng light o dark theme, o susunod sa iyong phone.</string>

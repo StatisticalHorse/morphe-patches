@@ -1246,6 +1246,15 @@ Indstillinger → Afspilning (eller Automatisk afspilning) → Afspil næste vid
   <string name="morphe_hide_view_count_summary">"Begrænsninger:
 • Shorts-hylder kan stadig vise antal visninger
 • Virker ikke med bilformat"</string>
+  <!-- 'View channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears under the account name at the top of the 'You' tab. -->
+  <string name="morphe_hide_view_channel_button_title">Skjul knappen \'Vis kanal\'</string>
+  <!-- 'Visit channel' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_channel_button_title">Skjul knappen \'Besøg kanal\'</string>
+  <!-- 'Visit Community' should be translated using the same localized wording YouTube displays for the button.
+          This button appears in the Subscriptions feed when a channel of the subscribed channels bar is selected. -->
+  <string name="morphe_hide_visit_community_button_title">Skjul knappen \"Besøg fællesskab\"</string>
   <string name="morphe_hide_web_search_results_title">Skjul websøgeresultater</string>
   <string name="morphe_hide_web_search_results_summary">Skjuler afsnittet \'Resultater fra internettet\' fra søgeresultaterne</string>
   <string name="morphe_hide_you_may_like_section_title">Skjul \'Du kan måske lide\' afsnit</string>
@@ -2390,7 +2399,7 @@ Automatisk optagelse stopper i inkognito, når kontoidentitet ikke er tilgængel
   <string name="morphe_custom_playback_speeds_parse_exception">Ugyldige tilpassede afspilningshastigheder</string>
   <string name="morphe_custom_speed_menu_title">Tilpasset menu for afspilningshastighed</string>
   <string name="morphe_enable_playback_audio_pitch_controls_title">Aktiver styring af lydtonehøjde</string>
-  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Stemmer lyder lysere eller som chipmunks, når hastigheden øges</string>
+  <string name="morphe_enable_playback_audio_pitch_controls_ai_hint">Stemmer lyder lys eller som chipmunks, når hastigheden øges</string>
   <string name="morphe_playback_audio_time_stretching_title">Tidsstrækning af lyd</string>
   <string name="morphe_playback_audio_time_stretching_summary">Gør det muligt at indstille hastighed og tonehøjde uafhængigt, hvilket kan forårsage lydartefakter</string>
   <string name="morphe_restore_old_speed_menu_title">Gendan gammel afspilningshastighedsmenu</string>

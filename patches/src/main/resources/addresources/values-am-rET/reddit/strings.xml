@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">የእኔ ቅድመ-ቅንብር</string>
+  <string name="morphe_glass_navigation_bar_preset_save">እንደ የእኔ ቅድመ-ቅንብር አስቀምጥ</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">የእኔን ቅድመ-ቅንብር አስወግድ</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">እንደ የእኔ ቅድመ-ቅንብር ተቀምጧል</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">የእኔ ቅድመ-ቅንብር ተወግዷል</string>
   <string name="morphe_glass_navigation_bar_readability_title">የንባብ ግልጽነት</string>
   <string name="morphe_glass_navigation_bar_readability_summary">በቀለል ያለ በረዶማ ብርጭቆ በስተጀርባ ያለውን ገጽ ያበራል እንዲሁም በጥቁር ብርጭቆ በስተጀርባ ያጠቁረዋል፤ በዚህም ምልክቶች እና መለያዎች ግልጽ ሆነው ይቆያሉ</string>
   <string name="morphe_glass_navigation_bar_refraction_title">ሪፍራክሽን</string>

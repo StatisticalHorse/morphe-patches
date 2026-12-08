@@ -195,6 +195,12 @@ Second \"item\" text"</string>
   <string name="morphe_glass_navigation_bar_preset_entry_material">Material 3</string>
   <string name="morphe_glass_navigation_bar_preset_entry_one_ui">One UI</string>
   <string name="morphe_glass_navigation_bar_preset_entry_color_os">ColorOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_harmony_os">HarmonyOS</string>
+  <string name="morphe_glass_navigation_bar_preset_entry_my_preset">Моје подешавање</string>
+  <string name="morphe_glass_navigation_bar_preset_save">Сачувај као Моје подешавање</string>
+  <string name="morphe_glass_navigation_bar_preset_remove">Уклони Моје подешавање</string>
+  <string name="morphe_glass_navigation_bar_preset_saved">Сачувано као Моје подешавање</string>
+  <string name="morphe_glass_navigation_bar_preset_removed">Моје подешавање је уклоњено</string>
   <string name="morphe_glass_navigation_bar_readability_title">Читкивост</string>
   <string name="morphe_glass_navigation_bar_readability_summary">Светли страницу иза светлог матираног стакла и затамњује је иза тамног стакла, како би иконице и ознаке остале јасне</string>
   <string name="morphe_glass_navigation_bar_refraction_title">Рефракција</string>
